@@ -1,0 +1,65 @@
+{
+ "invoice_id": "INV-2026-0021",
+ "is_credit_note": false,
+ "vendor": "Pierce & Pierce Holdings Ltd",
+ "vendor_address": {
+  "street": "19 Whitcomb-Stead Mews",
+  "postal_code": "E1 6BG",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Bergkristall Maschinenbau GmbH",
+ "recipient_address": {
+  "street": "Eichkätzchenweg 12",
+  "postal_code": "40990",
+  "city": "Düsseldorf"
+ },
+ "recipient_country": "DE",
+ "date": "2026-01-10",
+ "due_date": "2026-02-09",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Travel expenses (London–Vienna)",
+   "quantity": 10,
+   "unit_price": 430.3,
+   "vat_rate": 0.2,
+   "amount": 4303.0
+  },
+  {
+   "description": "Database optimisation retainer — March",
+   "quantity": 3,
+   "unit_price": 37804.7,
+   "vat_rate": 0.2,
+   "amount": 113414.1
+  },
+  {
+   "description": "Board meeting facilitation",
+   "quantity": 2,
+   "unit_price": 35657.3,
+   "vat_rate": 0.2,
+   "amount": 71314.6
+  },
+  {
+   "description": "Training materials — onboarding programme",
+   "quantity": 1,
+   "unit_price": 23048.2,
+   "vat_rate": 0.2,
+   "amount": 23048.2
+  },
+  {
+   "description": "External reviewer honorarium",
+   "quantity": 1,
+   "unit_price": 47971.3,
+   "vat_rate": 0.2,
+   "amount": 47971.3
+  }
+ ],
+ "subtotal": 260061.2,
+ "vat_rate": 0.2,
+ "vat_amount": 52010.24,
+ "discount_amount": 0,
+ "total": 312061.44,
+ "payment_terms": "2/10 net 30",
+ "bank_details": "Barclays | IBAN: GB53 9375 8928 0848 1867 49 | BIC: BARCGB22XXX"
+}

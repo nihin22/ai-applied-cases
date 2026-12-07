@@ -1,0 +1,65 @@
+{
+ "invoice_id": "INV-2026-0017",
+ "is_credit_note": false,
+ "vendor": "Wonka Industries AG",
+ "vendor_address": {
+  "street": "rue du Lac-Caché 42",
+  "postal_code": "1204",
+  "city": "Genève"
+ },
+ "vendor_country": "CH",
+ "recipient": "Mittelstand Digital Solutions GmbH",
+ "recipient_address": {
+  "street": "Beispielgasse 34",
+  "postal_code": "80331",
+  "city": "München"
+ },
+ "recipient_country": "DE",
+ "date": "2026-04-07",
+ "due_date": "2026-04-21",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Travel expenses (London–Vienna)",
+   "quantity": 5,
+   "unit_price": 1940.8,
+   "vat_rate": 0.2,
+   "amount": 9704
+  },
+  {
+   "description": "SEO audit (Q1 2026)",
+   "quantity": 1,
+   "unit_price": 27875.5,
+   "vat_rate": 0.2,
+   "amount": 27875.5
+  },
+  {
+   "description": "Database optimisation retainer — March",
+   "quantity": 10,
+   "unit_price": 1310.3,
+   "vat_rate": 0.2,
+   "amount": 13103
+  },
+  {
+   "description": "Architecture review (whiteboarding session)",
+   "quantity": 1,
+   "unit_price": 46564,
+   "vat_rate": 0.2,
+   "amount": 46564
+  },
+  {
+   "description": "Legal opinion — cross-border financing",
+   "quantity": 1,
+   "unit_price": 47659.9,
+   "vat_rate": 0.2,
+   "amount": 47659.9
+  }
+ ],
+ "subtotal": 144906.4,
+ "vat_rate": 0.2,
+ "vat_amount": 28981.28,
+ "discount_amount": 0,
+ "total": 173887.68,
+ "payment_terms": "Payable within 14 days",
+ "bank_details": "Raiffeisen Schweiz | IBAN: CH08 5652 7627 8017 0604 8 | BIC: RAIFCH22XXX"
+}

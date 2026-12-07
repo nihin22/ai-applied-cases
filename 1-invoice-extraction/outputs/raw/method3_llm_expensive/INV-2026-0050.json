@@ -1,0 +1,51 @@
+{
+ "invoice_id": "INV-2026-0050",
+ "is_credit_note": false,
+ "vendor": "Sabre International GmbH",
+ "vendor_address": {
+  "street": "Nebelkaiserweg 128",
+  "postal_code": "1070",
+  "city": "Wien"
+ },
+ "vendor_country": "AT",
+ "recipient": "Mittelstand Digital Solutions GmbH",
+ "recipient_address": {
+  "street": "Beispielgasse 34",
+  "postal_code": "80331",
+  "city": "München"
+ },
+ "recipient_country": "DE",
+ "date": "2026-01-23",
+ "due_date": "2026-02-22",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Training materials — onboarding programme",
+   "quantity": 1,
+   "unit_price": 40427.3,
+   "vat_rate": 0.2,
+   "amount": 40427.3
+  },
+  {
+   "description": "Regulatory filing — Companies House",
+   "quantity": 1,
+   "unit_price": 28088.1,
+   "vat_rate": 0.2,
+   "amount": 28088.1
+  },
+  {
+   "description": "Cloud infrastructure migration — Phase 2 of 7 (estimated)",
+   "quantity": 3,
+   "unit_price": 29070.2,
+   "vat_rate": 0.2,
+   "amount": 87210.6
+  }
+ ],
+ "subtotal": 155726.0,
+ "vat_rate": 0.2,
+ "vat_amount": 31145.2,
+ "discount_amount": 0,
+ "total": 186871.2,
+ "payment_terms": "2/10 net 30",
+ "bank_details": "Raiffeisenbank Austria | IBAN: AT47 8054 9940 5795 5152 | BIC: RZBAATWWXXX"
+}

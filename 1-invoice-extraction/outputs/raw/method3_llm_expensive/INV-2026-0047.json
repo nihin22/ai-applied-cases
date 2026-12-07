@@ -1,0 +1,51 @@
+{
+ "invoice_id": "INV-2026-0047",
+ "is_credit_note": false,
+ "vendor": "Bluth Development Company LLC",
+ "vendor_address": {
+  "street": "25 Greywell Close",
+  "postal_code": "EC2R 6AA",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Bergkristall Maschinenbau GmbH",
+ "recipient_address": {
+  "street": "Haselgrundstraße 78",
+  "postal_code": "10115",
+  "city": "Berlin"
+ },
+ "recipient_country": "DE",
+ "date": "2026-02-26",
+ "due_date": "2026-02-26",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Server maintenance — March 2026",
+   "quantity": 100,
+   "unit_price": 328.6,
+   "vat_rate": 0.2,
+   "amount": 32860.0
+  },
+  {
+   "description": "For Travel expenses (London–Vienna)",
+   "quantity": 1,
+   "unit_price": 39789.9,
+   "vat_rate": 0.2,
+   "amount": 39789.9
+  },
+  {
+   "description": "For Retainer fee — ongoing counsel",
+   "quantity": 1,
+   "unit_price": 43902.0,
+   "vat_rate": 0.2,
+   "amount": 43902.0
+  }
+ ],
+ "subtotal": 116551.9,
+ "vat_rate": 0.2,
+ "vat_amount": 23310.38,
+ "discount_amount": 0,
+ "total": 139862.28,
+ "payment_terms": "Due upon receipt",
+ "bank_details": "Bank: HSBC UK | IBAN: GB86 9604 8708 9703 2785 09 | BIC: HBUKGB4BXXX"
+}

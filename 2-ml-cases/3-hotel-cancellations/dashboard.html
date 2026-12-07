@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hotel overbooking dashboard</title><style>
+body{font:14px system-ui,sans-serif;margin:0;background:#f4f5f7;color:#1b1f24}
+header{background:#1f3a5f;color:#fff;padding:16px 24px}h1{margin:0;font-size:20px}header p{margin:4px 0 0;opacity:.85}
+main{max-width:1200px;margin:auto;padding:16px 24px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:16px}
+.tile{background:#fff;border:1px solid #d9dde3;border-radius:8px;padding:12px}.tile span{color:#5d6b7c;font-size:12px;display:block}.tile b{font-size:22px}
+.card{background:#fff;border:1px solid #d9dde3;border-radius:8px;padding:12px}
+svg text{font-size:11px;fill:#5d6b7c}.legend span{margin-right:16px}
+table{border-collapse:collapse;width:100%;margin-top:12px}td,th{border-bottom:1px solid #e3e6ea;padding:4px 8px;text-align:right}th:first-child,td:first-child{text-align:left}
+tr.over td{background:#fdecea}
+</style></head><body>
+<header><h1>Should the hotel overbook? – nightly bookings vs. expected room use</h1>
+<p>Model: Random Forest · capacity 37 rooms · expected rooms = Σ (1 − cancellation probability) of the reservations staying that night</p></header>
+<main><div class=tiles>
+<div class=tile><span>Planned reservations</span><b>200</b></div>
+<div class=tile><span>Average cancellation probability</span><b>46%</b></div>
+<div class=tile><span>Nights where bookings &gt; 37</span><b>1</b></div>
+<div class=tile><span>Nights where expected use &gt; 37</span><b>0</b></div>
+<div class=tile><span>Peak expected rooms</span><b>18.9 (2026-11-22)</b></div></div>
+<div class=card><div class=legend><span style="color:#9fb8d4">■ booked rooms</span><span style="color:#1f4e79">━ expected rooms used</span><span style="color:#d62828">┄ capacity 37</span></div>
+<svg id=chart viewBox="0 0 1100 380" width="100%"></svg>
+<table id=tbl><tr><th>Night</th><th>Bookings</th><th>Expected rooms used</th><th>Spare rooms (37 − expected)</th></tr></table></div>
+</main><script>
+const S = [{"date": "2026-11-03", "bookings": 10, "expected": 6.63}, {"date": "2026-11-04", "bookings": 19, "expected": 12.42}, {"date": "2026-11-05", "bookings": 23, "expected": 14.65}, {"date": "2026-11-06", "bookings": 23, "expected": 13.91}, {"date": "2026-11-07", "bookings": 26, "expected": 16.48}, {"date": "2026-11-08", "bookings": 27, "expected": 17.77}, {"date": "2026-11-09", "bookings": 27, "expected": 15.91}, {"date": "2026-11-10", "bookings": 32, "expected": 18.61}, {"date": "2026-11-11", "bookings": 29, "expected": 16.21}, {"date": "2026-11-12", "bookings": 31, "expected": 16.56}, {"date": "2026-11-13", "bookings": 31, "expected": 16.9}, {"date": "2026-11-14", "bookings": 29, "expected": 15.5}, {"date": "2026-11-15", "bookings": 30, "expected": 16.43}, {"date": "2026-11-16", "bookings": 32, "expected": 17.28}, {"date": "2026-11-17", "bookings": 31, "expected": 15.17}, {"date": "2026-11-18", "bookings": 33, "expected": 15.19}, {"date": "2026-11-19", "bookings": 33, "expected": 15.13}, {"date": "2026-11-20", "bookings": 32, "expected": 15.72}, {"date": "2026-11-21", "bookings": 35, "expected": 17.47}, {"date": "2026-11-22", "bookings": 38, "expected": 18.94}, {"date": "2026-11-23", "bookings": 25, "expected": 12.58}, {"date": "2026-11-24", "bookings": 14, "expected": 6.79}, {"date": "2026-11-25", "bookings": 8, "expected": 4.26}, {"date": "2026-11-26", "bookings": 6, "expected": 3.32}, {"date": "2026-11-27", "bookings": 1, "expected": 0.89}, {"date": "2026-11-28", "bookings": 1, "expected": 0.89}, {"date": "2026-11-29", "bookings": 1, "expected": 0.89}], CAP = 37, W = 1100, H = 380, L = 45, R = 10, T = 15, B = 45;
+const svg = document.getElementById('chart'), max = Math.max(CAP + 5, ...S.map(s => s.bookings)) * 1.05;
+const x = i => L + (i + 0.5) * (W - L - R) / S.length, y = v => H - B - v / max * (H - T - B), bw = (W - L - R) / S.length * 0.7;
+let g = '';
+for (let v = 0; v <= max; v += 10) g += `<line x1=${L} x2=${W-R} y1=${y(v)} y2=${y(v)} stroke="#eef0f3"/><text x=${L-6} y=${y(v)+4} text-anchor=end>${v}</text>`;
+S.forEach((s, i) => { g += `<rect x=${x(i)-bw/2} y=${y(s.bookings)} width=${bw} height=${y(0)-y(s.bookings)} fill="${s.bookings>CAP?'#f2b8b5':'#9fb8d4'}"><title>${s.date}: ${s.bookings} bookings, ${s.expected} expected</title></rect>`;
+  if (i % Math.ceil(S.length / 15) === 0) g += `<text x=${x(i)} y=${H-B+16} text-anchor=middle>${s.date.slice(5)}</text>`; });
+g += `<polyline fill=none stroke="#1f4e79" stroke-width=2.5 points="${S.map((s,i)=>x(i)+','+y(s.expected)).join(' ')}"/>`;
+g += `<line x1=${L} x2=${W-R} y1=${y(CAP)} y2=${y(CAP)} stroke="#d62828" stroke-width=2 stroke-dasharray="6 4"/><text x=${W-R} y=${y(CAP)-5} text-anchor=end fill="#d62828">capacity 37</text>`;
+svg.innerHTML = g;
+const tb = document.getElementById('tbl');
+S.forEach(s => tb.insertAdjacentHTML('beforeend', `<tr class="${s.expected>CAP?'over':''}"><td>${s.date}</td><td>${s.bookings}</td><td>${s.expected.toFixed(1)}</td><td>${(CAP-s.expected).toFixed(1)}</td></tr>`));
+</script></body></html>

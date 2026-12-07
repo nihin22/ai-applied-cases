@@ -1,0 +1,52 @@
+{
+ "invoice_id": "INV-2026-0004",
+ "vendor": "Vandelay Industries GmbH",
+ "recipient": "Mittelstand Digital Solutions GmbH",
+ "date": "2026-02-23",
+ "line_items": [
+  {
+   "amount": 6152.4,
+   "description": "Legal opinion — cross-border financing",
+   "quantity": 1,
+   "unit_price": 6152.4
+  },
+  {
+   "amount": 13741.1,
+   "description": "Quarterly newsletter design",
+   "quantity": 1,
+   "unit_price": 13741.1
+  },
+  {
+   "amount": 56820.2,
+   "description": "Software licence renewal — 50 seats",
+   "quantity": 2,
+   "unit_price": 28410.1
+  },
+  {
+   "amount": 109081.2,
+   "description": "Strategic advisory — Q1 2026 (PowerPoints not included)",
+   "quantity": 3,
+   "unit_price": 36360.4
+  }
+ ],
+ "subtotal": 185794.9,
+ "total": 218494.8,
+ "bank_details": "Bank Austria | IBAN: AT88 1954 3276 2301 3199 | BIC: BKAUATWWXXX",
+ "currency": "EUR",
+ "due_date": "2026-03-25",
+ "payment_terms": "2/10 net 30",
+ "recipient_address": {
+  "city": "Hamburg",
+  "postal_code": "20354",
+  "street": "Kupferschmiedsweg 17"
+ },
+ "recipient_country": "DE",
+ "vat_amount": 37158.98,
+ "vat_rate": 0.2,
+ "vendor_address": {
+  "city": "Wien",
+  "postal_code": "1020",
+  "street": "Holunderried 4"
+ },
+ "vendor_country": "AT"
+}

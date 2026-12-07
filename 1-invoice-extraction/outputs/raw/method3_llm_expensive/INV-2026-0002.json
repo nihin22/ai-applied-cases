@@ -1,0 +1,72 @@
+{
+ "invoice_id": "INV-2026-0002",
+ "is_credit_note": false,
+ "vendor": "ACME Laboratories International S.A.",
+ "vendor_address": {
+  "street": "5 cours Magnolia-Sèche",
+  "postal_code": "13100",
+  "city": "Aix-en-Provence"
+ },
+ "vendor_country": "FR",
+ "recipient": "Europäische Verwaltungskontor AG",
+ "recipient_address": {
+  "street": "Feldspatplatz 9",
+  "postal_code": "5020",
+  "city": "Salzburg"
+ },
+ "recipient_country": "AT",
+ "date": "2026-04-10",
+ "due_date": "2026-05-10",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Travel expenses (London–Vienna)",
+   "quantity": 2,
+   "unit_price": 23279.9,
+   "vat_rate": 0.2,
+   "amount": 46559.8
+  },
+  {
+   "description": "Executive workshop: 'AI Strategy'",
+   "quantity": 3,
+   "unit_price": 7734.3,
+   "vat_rate": 0.2,
+   "amount": 23202.9
+  },
+  {
+   "description": "Travel expenses (Frankfurt–Zürich)",
+   "quantity": 1,
+   "unit_price": 47421.0,
+   "vat_rate": 0.2,
+   "amount": 47421.0
+  },
+  {
+   "description": "Retainer fee — ongoing counsel",
+   "quantity": 10,
+   "unit_price": 457.3,
+   "vat_rate": 0.2,
+   "amount": 4573.0
+  },
+  {
+   "description": "Cloud infrastructure migration — Phase 2 of 7 (estimated)",
+   "quantity": 1,
+   "unit_price": 944.0,
+   "vat_rate": 0.2,
+   "amount": 944.0
+  },
+  {
+   "description": "Board meeting facilitation",
+   "quantity": 100,
+   "unit_price": 326.5,
+   "vat_rate": 0.2,
+   "amount": 32650.0
+  }
+ ],
+ "subtotal": 155350.7,
+ "vat_rate": 0.2,
+ "vat_amount": 31070.14,
+ "discount_amount": 3107.01,
+ "total": 188813.24,
+ "payment_terms": "Net 30 days",
+ "bank_details": "Crédit Agricole | IBAN: FR55 8722 1509 4529 1814 7560 769 | BIC: AGRIFRPPXXX"
+}

@@ -1,0 +1,7 @@
+# Recommendation: which results to show store employees
+
+**Show the Roboflow results (`empty-spaces-detection-in-shelf-data/2`) as image overlays, and do not show the LLM results (`gemini-flash-lite-latest`) to employees.** The overlays should point staff to a location on the shelf; the counts should not be presented as exact numbers.
+
+This is based on a visual review of the 7 photos in `compare.html`. There is no ground-truth count, so it is a qualitative judgement rather than a measured accuracy. The LLM found some real gaps well (the large gaps in `WA0014` and `WA0017`), but it is too unreliable for daily use: it reported 39 gaps in `WA0012`, most of them small overlapping boxes piled on one stocked area, and it drew 6 boxes across mostly stocked shelves in `WA0010`. Those two images account for 45 of its 62 detections, and false alarms like these would quickly teach staff to ignore the tool. Roboflow's errors are smaller and easier to live with, but it is not perfect: it missed gaps (0 detections in `WA0011`, where the LLM marked a plausible gap) and marked the floor below the shelves in `WA0017`.
+
+Before rollout, I would restrict detections to the shelf area to remove the floor errors, tune the confidence threshold on a small hand-counted sample, and have employees confirm each gap by looking at the shelf. A single Roboflow count is not reliable enough to rank zones on its own, so restocking priorities should only be compared across zones after that hand-counted check.

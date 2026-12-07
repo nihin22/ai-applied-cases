@@ -1,0 +1,72 @@
+{
+ "invoice_id": "INV-2026-0015",
+ "is_credit_note": false,
+ "vendor": "Dunder Mifflin Europe GmbH",
+ "vendor_address": {
+  "street": "Beispielgasse 34",
+  "postal_code": "80331",
+  "city": "München"
+ },
+ "vendor_country": "DE",
+ "recipient": "Rheintal Infrastruktur Holding AG",
+ "recipient_address": {
+  "street": "Nebelkaiserweg 128",
+  "postal_code": "1070",
+  "city": "Wien"
+ },
+ "recipient_country": "AT",
+ "date": "2026-01-04",
+ "due_date": "2026-03-05",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Consulting hours — Associate",
+   "quantity": 1,
+   "unit_price": 36006.72,
+   "vat_rate": 0,
+   "amount": 36006.72
+  },
+  {
+   "description": "Due-diligence memorandum — Project Thornbury",
+   "quantity": 1,
+   "unit_price": 53787.96,
+   "vat_rate": 0,
+   "amount": 53787.96
+  },
+  {
+   "description": "Strategic advisory — Q1 2026 (PowerPoints not included)",
+   "quantity": 1,
+   "unit_price": 29909.88,
+   "vat_rate": 0,
+   "amount": 29909.88
+  },
+  {
+   "description": "Legal opinion — cross-border financing",
+   "quantity": 1,
+   "unit_price": 7888.56,
+   "vat_rate": 0,
+   "amount": 7888.56
+  },
+  {
+   "description": "Regulatory filing — Companies House",
+   "quantity": 1,
+   "unit_price": 8349.48,
+   "vat_rate": 0,
+   "amount": 8349.48
+  },
+  {
+   "description": "Quarterly newsletter design",
+   "quantity": 50,
+   "unit_price": 479.52,
+   "vat_rate": 0,
+   "amount": 23976.0
+  }
+ ],
+ "subtotal": 159928.6,
+ "vat_rate": 0,
+ "vat_amount": 0,
+ "discount_amount": 0,
+ "total": 159918.6,
+ "payment_terms": "Net 60 days",
+ "bank_details": "Deutsche Bank | IBAN: DE68 9865 3353 7145 1751 60 | BIC: DEUTDEFFXXX"
+}

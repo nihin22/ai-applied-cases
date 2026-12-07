@@ -1,0 +1,72 @@
+{
+ "invoice_id": "INV-2026-0032",
+ "is_credit_note": false,
+ "vendor": "Weyland-Yutani Europe S.A.",
+ "vendor_address": {
+  "street": "47 rue des Lilas Perdus",
+  "postal_code": "75008",
+  "city": "Paris"
+ },
+ "vendor_country": "FR",
+ "recipient": "Helvetica Technische Beratung AG",
+ "recipient_address": {
+  "street": "rue du Lac-Caché 42",
+  "postal_code": "1204",
+  "city": "Genève"
+ },
+ "recipient_country": "CH",
+ "date": "2026-03-23",
+ "due_date": "2026-04-22",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "SEO audit (Q1 2026)",
+   "quantity": 3,
+   "unit_price": 39999.3,
+   "vat_rate": 0.2,
+   "amount": 119997.9
+  },
+  {
+   "description": "Backup verification (annual)",
+   "quantity": 50,
+   "unit_price": 455.4,
+   "vat_rate": 0.2,
+   "amount": 22770.0
+  },
+  {
+   "description": "Documentation cleanup (Sisyphean endeavour)",
+   "quantity": 50,
+   "unit_price": 277.1,
+   "vat_rate": 0.2,
+   "amount": 13855.0
+  },
+  {
+   "description": "Translation services (EN ↔ DE, 12k words)",
+   "quantity": 1,
+   "unit_price": 39578.1,
+   "vat_rate": 0.2,
+   "amount": 39578.1
+  },
+  {
+   "description": "Executive workshop: 'AI Strategy'",
+   "quantity": 2,
+   "unit_price": 30353.1,
+   "vat_rate": 0.2,
+   "amount": 60706.2
+  },
+  {
+   "description": "Software licence renewal — 50 seats",
+   "quantity": 2,
+   "unit_price": 4495.1,
+   "vat_rate": 0.2,
+   "amount": 8990.2
+  }
+ ],
+ "subtotal": 265907.4,
+ "vat_rate": 0.2,
+ "vat_amount": 53179.48,
+ "discount_amount": 18612.82,
+ "total": 300464.06,
+ "payment_terms": "Net 30 days",
+ "bank_details": "Bank: Crédit Agricole | IBAN: FR52 2349 4762 4696 6031 2873 031 | BIC: AGRIFRPPXXX"
+}

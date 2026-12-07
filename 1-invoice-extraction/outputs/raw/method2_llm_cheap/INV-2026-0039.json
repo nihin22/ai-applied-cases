@@ -1,0 +1,44 @@
+{
+ "invoice_id": "INV-2026-0039",
+ "is_credit_note": false,
+ "vendor": "Massive Dynamic Europe Ltd",
+ "vendor_address": {
+  "street": "91 Gussetry Chambers",
+  "postal_code": "WC2B 6AA",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Groupe Industriel Dufresne S.A.",
+ "recipient_address": {
+  "street": "47 rue des Lilas Perdus",
+  "postal_code": "75008",
+  "city": "Paris"
+ },
+ "recipient_country": "FR",
+ "date": "2026-01-15",
+ "due_date": "2026-02-14",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Translation services (EN ↔ DE, 12k words)",
+   "quantity": 50,
+   "unit_price": 296.9,
+   "vat_rate": 0.2,
+   "amount": 14845.0
+  },
+  {
+   "description": "Consulting hours — Senior Partner",
+   "quantity": 1,
+   "unit_price": 9483.8,
+   "vat_rate": 0.2,
+   "amount": 9483.8
+  }
+ ],
+ "subtotal": 24328.8,
+ "vat_rate": 0.2,
+ "vat_amount": 4865.76,
+ "discount_amount": 0.0,
+ "total": 29194.56,
+ "payment_terms": "Net 30 days",
+ "bank_details": "Bank: Lloyds Bank | IBAN: GB73 1015 9436 7370 1777 38 | BIC: LOYDGB21XXX"
+}

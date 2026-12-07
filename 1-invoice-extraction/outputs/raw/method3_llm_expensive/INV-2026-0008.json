@@ -1,0 +1,72 @@
+{
+ "invoice_id": "INV-2026-0008",
+ "is_credit_note": false,
+ "vendor": "Los Pollos Hermanos Europe LLC",
+ "vendor_address": {
+  "street": "25 Greywell Close",
+  "postal_code": "EC2R 6AA",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Rheintal Infrastruktur Holding AG",
+ "recipient_address": {
+  "street": "Stummfuchsgasse 47",
+  "postal_code": "1100",
+  "city": "Wien"
+ },
+ "recipient_country": "AT",
+ "date": "2026-03-13",
+ "due_date": "2026-04-12",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Penetration testing — scope per SOW 2026-03",
+   "quantity": 1.0,
+   "unit_price": 24420.9,
+   "vat_rate": 0.2,
+   "amount": 24420.9
+  },
+  {
+   "description": "Annual subscription — enterprise tier (unused features included)",
+   "quantity": 1.0,
+   "unit_price": 33326.8,
+   "vat_rate": 0.2,
+   "amount": 33326.8
+  },
+  {
+   "description": "Board meeting facilitation",
+   "quantity": 4.0,
+   "unit_price": 11533.5,
+   "vat_rate": 0.2,
+   "amount": 46134.0
+  },
+  {
+   "description": "Consulting hours — Associate",
+   "quantity": 20.0,
+   "unit_price": 214.7,
+   "vat_rate": 0.2,
+   "amount": 4294.0
+  },
+  {
+   "description": "Executive workshop (2 days)",
+   "quantity": 3.0,
+   "unit_price": 12873.5,
+   "vat_rate": 0.2,
+   "amount": 38620.5
+  },
+  {
+   "description": "Quarterly newsletter design",
+   "quantity": 1.0,
+   "unit_price": 20864.3,
+   "vat_rate": 0.2,
+   "amount": 20864.3
+  }
+ ],
+ "subtotal": 167660.5,
+ "vat_rate": 0.2,
+ "vat_amount": 33532.1,
+ "discount_amount": 0.0,
+ "total": 201192.6,
+ "payment_terms": "2/10 net 30",
+ "bank_details": "Barclays | IBAN: GB77 1413 7186 7225 0145 01 | BIC: BARCGB22XXX"
+}

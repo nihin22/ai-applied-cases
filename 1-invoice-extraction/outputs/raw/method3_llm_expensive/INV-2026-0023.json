@@ -1,0 +1,86 @@
+{
+ "invoice_id": "INV-2026-0023",
+ "is_credit_note": false,
+ "vendor": "Sterling Cooper Draper Pryce",
+ "vendor_address": {
+  "street": "42 Fenfell Rise",
+  "postal_code": "EC1M 3JB",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Baltic Amber Services OÜ",
+ "recipient_address": {
+  "street": "Pajumarja tänav 23",
+  "postal_code": "10141",
+  "city": "Tallinn"
+ },
+ "recipient_country": "EE",
+ "date": "2026-01-03",
+ "due_date": "2026-02-02",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Executive workshop (2 days)",
+   "quantity": 1,
+   "unit_price": 49743.24,
+   "vat_rate": 0.2,
+   "amount": 49743.24
+  },
+  {
+   "description": "Server maintenance — March 2026",
+   "quantity": 10,
+   "unit_price": 166.32,
+   "vat_rate": 0.2,
+   "amount": 1663.2
+  },
+  {
+   "description": "Executive workshop: 'AI Strategy'",
+   "quantity": 1,
+   "unit_price": 29826.72,
+   "vat_rate": 0.2,
+   "amount": 29826.72
+  },
+  {
+   "description": "Cloud infrastructure migration — Phase 2 of 7 (estimated)",
+   "quantity": 1,
+   "unit_price": 18183.0,
+   "vat_rate": 0.2,
+   "amount": 18183.0
+  },
+  {
+   "description": "Database optimisation retainer — March",
+   "quantity": 3,
+   "unit_price": 19132.08,
+   "vat_rate": 0.2,
+   "amount": 57396.24
+  },
+  {
+   "description": "Quarterly newsletter design",
+   "quantity": 2,
+   "unit_price": 20499.96,
+   "vat_rate": 0.2,
+   "amount": 40999.92
+  },
+  {
+   "description": "Emergency weekend support call (45 minutes, felt longer)",
+   "quantity": 1,
+   "unit_price": 26202.84,
+   "vat_rate": 0.2,
+   "amount": 26202.84
+  },
+  {
+   "description": "Retainer fee — ongoing counsel",
+   "quantity": 10,
+   "unit_price": 2211.36,
+   "vat_rate": 0.2,
+   "amount": 22113.6
+  }
+ ],
+ "subtotal": 246128.76,
+ "vat_rate": 0.2,
+ "vat_amount": 0,
+ "discount_amount": 0,
+ "total": 246128.76,
+ "payment_terms": "Net 30 days",
+ "bank_details": "Bank: Lloyds Bank | IBAN: GB82 1098 6934 0548 1966 20 | BIC: LOYDGB21XXX"
+}

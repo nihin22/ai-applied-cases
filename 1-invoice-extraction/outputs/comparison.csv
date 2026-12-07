@@ -1,0 +1,5 @@
+﻿method,invoices_fully_correct,header_field_accuracy,line_field_accuracy,subtotal,vat_rate,vat_amount,discount_amount,total,date,due_date,vendor,recipient,vendor_postal_code,recipient_postal_code,payment_terms,is_credit_note,line_quantity,line_unit_price,line_amount,line_vat_rate,line_description
+method1_rules,14/50,94.7,83.6,33/50,32/50,40/50,50/50,39/50,50/50,50/50,50/50,50/50,50/50,50/50,50/50,50/50,206/206,160/206,160/206,135/206,200/206
+method2_llm_cheap,13/50,94.2,88.2,33/50,46/50,42/50,50/50,39/50,50/50,50/50,50/50,50/50,50/50,50/50,50/50,50/50,204/206,159/206,160/206,193/206,192/206
+method3_llm_expensive,9/50,93.4,88.9,34/50,46/50,40/50,50/50,39/50,50/50,50/50,50/50,50/50,50/50,50/50,50/50,50/50,206/206,160/206,160/206,195/206,195/206
+method4_refined,50/50,100.0,100.0,50/50,50/50,50/50,50/50,50/50,50/50,50/50,50/50,50/50,50/50,50/50,50/50,50/50,206/206,206/206,206/206,206/206,206/206

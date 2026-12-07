@@ -1,0 +1,65 @@
+{
+ "invoice_id": "INV-2026-0026",
+ "is_credit_note": false,
+ "vendor": "Hooli Enterprise Solutions GmbH",
+ "vendor_address": {
+  "street": "Eichkätzchenweg 12",
+  "postal_code": "40990",
+  "city": "Düsseldorf"
+ },
+ "vendor_country": "DE",
+ "recipient": "Benelux Windmill Automation B.V.",
+ "recipient_address": {
+  "street": "Walvisgracht 421",
+  "postal_code": "1017 BP",
+  "city": "Amsterdam"
+ },
+ "recipient_country": "NL",
+ "date": "2026-02-06",
+ "due_date": "2026-03-08",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Executive workshop: 'AI Strategy'",
+   "quantity": 2,
+   "unit_price": 7817.5,
+   "vat_rate": 0.2,
+   "amount": 15635
+  },
+  {
+   "description": "Quarterly newsletter design",
+   "quantity": 4,
+   "unit_price": 23332.1,
+   "vat_rate": 0.2,
+   "amount": 93328.4
+  },
+  {
+   "description": "Retainer fee — ongoing counsel",
+   "quantity": 3,
+   "unit_price": 17856.6,
+   "vat_rate": 0.2,
+   "amount": 53569.8
+  },
+  {
+   "description": "Marketing collateral refresh",
+   "quantity": 2,
+   "unit_price": 44296.6,
+   "vat_rate": 0.2,
+   "amount": 88593.2
+  },
+  {
+   "description": "Board meeting facilitation",
+   "quantity": 3,
+   "unit_price": 29914.1,
+   "vat_rate": 0.2,
+   "amount": 89742.3
+  }
+ ],
+ "subtotal": 340868.7,
+ "vat_rate": 0.2,
+ "vat_amount": 68173.74,
+ "discount_amount": 17043.44,
+ "total": 384159.02,
+ "payment_terms": "Net 30 days",
+ "bank_details": "Bank: Sparkasse | IBAN: DE82 7076 3049 1451 3074 80 | BIC: SPKADEFFXXX"
+}

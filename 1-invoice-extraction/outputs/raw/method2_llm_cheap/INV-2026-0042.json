@@ -1,0 +1,58 @@
+{
+ "invoice_id": "INV-2026-0042",
+ "is_credit_note": false,
+ "vendor": "The Daily Planet",
+ "vendor_address": {
+  "street": "25 Greywell Close",
+  "postal_code": "EC2R 6AA",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Mittelstand Digital Solutions GmbH",
+ "recipient_address": {
+  "street": "Kupferschmiedsweg 17",
+  "postal_code": "20354",
+  "city": "Hamburg"
+ },
+ "recipient_country": "DE",
+ "date": "2026-04-12",
+ "due_date": "2026-05-12",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Annual subscription — enterprise tier (unused features included)",
+   "quantity": 5.0,
+   "unit_price": 676.8,
+   "vat_rate": 0.2,
+   "amount": 3384.0
+  },
+  {
+   "description": "Travel expenses (London–Vienna)",
+   "quantity": 1.0,
+   "unit_price": 34559.3,
+   "vat_rate": 0.2,
+   "amount": 34559.3
+  },
+  {
+   "description": "External reviewer honorarium",
+   "quantity": 10.0,
+   "unit_price": 829.5,
+   "vat_rate": 0.2,
+   "amount": 8295.0
+  },
+  {
+   "description": "Consulting hours — Associate",
+   "quantity": 1.0,
+   "unit_price": 37063.4,
+   "vat_rate": 0.2,
+   "amount": 37063.4
+  }
+ ],
+ "subtotal": 83301.7,
+ "vat_rate": 0.2,
+ "vat_amount": 16660.34,
+ "discount_amount": 2082.54,
+ "total": 97879.5,
+ "payment_terms": "Net 30 days",
+ "bank_details": "Bank: Lloyds Bank | IBAN: GB32 5645 9225 4202 6356 00 | BIC: LOYDGB21XXX"
+}

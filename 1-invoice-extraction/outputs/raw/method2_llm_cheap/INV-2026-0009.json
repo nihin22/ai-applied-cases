@@ -1,0 +1,58 @@
+{
+ "invoice_id": "INV-2026-0009",
+ "is_credit_note": false,
+ "vendor": "Praxis Consulting Group AG",
+ "vendor_address": {
+  "street": "Stummfuchsgasse 47",
+  "postal_code": "1100",
+  "city": "Wien"
+ },
+ "vendor_country": "AT",
+ "recipient": "Baltic Amber Services OÜ",
+ "recipient_address": {
+  "street": "Pajumarja tänav 23",
+  "postal_code": "10141",
+  "city": "Tallinn"
+ },
+ "recipient_country": "EE",
+ "date": "2026-02-17",
+ "due_date": "2026-03-19",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Server colocation fees — rack 14-B",
+   "quantity": 2,
+   "unit_price": 42995.2,
+   "vat_rate": 0.2,
+   "amount": 85990.4
+  },
+  {
+   "description": "Quarterly newsletter design",
+   "quantity": 1,
+   "unit_price": 1756.8,
+   "vat_rate": 0.2,
+   "amount": 1756.8
+  },
+  {
+   "description": "Hardware procurement — 4 workstations",
+   "quantity": 20,
+   "unit_price": 196.2,
+   "vat_rate": 0.2,
+   "amount": 3924.0
+  },
+  {
+   "description": "Annual subscription — enterprise tier (unused features included)",
+   "quantity": 5,
+   "unit_price": 418.0,
+   "vat_rate": 0.2,
+   "amount": 2090.0
+  }
+ ],
+ "subtotal": 93761.2,
+ "vat_rate": 0.2,
+ "vat_amount": 18752.24,
+ "discount_amount": 0,
+ "total": 112513.44,
+ "payment_terms": "2/10 net 30",
+ "bank_details": "Raiffeisenbank Austria | IBAN: AT01 9834 4692 2579 6657 | BIC: RZBAATWWXXX"
+}

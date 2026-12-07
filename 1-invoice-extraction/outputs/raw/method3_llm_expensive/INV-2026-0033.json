@@ -1,0 +1,65 @@
+{
+ "invoice_id": "INV-2026-0033",
+ "is_credit_note": false,
+ "vendor": "InGen BioSciences S.A.",
+ "vendor_address": {
+  "street": "12 avenue Verrebrille",
+  "postal_code": "75008",
+  "city": "Paris"
+ },
+ "vendor_country": "FR",
+ "recipient": "Europäische Verwaltungskontor AG",
+ "recipient_address": {
+  "street": "Silberknopfstraße 14",
+  "postal_code": "8010",
+  "city": "Graz"
+ },
+ "recipient_country": "AT",
+ "date": "2026-03-21",
+ "due_date": "2026-04-04",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Cloud infrastructure migration — Phase 2 of 7 (estimated)",
+   "quantity": 1,
+   "unit_price": 40346.52,
+   "vat_rate": 0.2,
+   "amount": 40346.52
+  },
+  {
+   "description": "Consulting hours — Associate",
+   "quantity": 1,
+   "unit_price": 36763.68,
+   "vat_rate": 0.2,
+   "amount": 36763.68
+  },
+  {
+   "description": "Legal opinion — cross-border financing",
+   "quantity": 1,
+   "unit_price": 46820.76,
+   "vat_rate": 0.2,
+   "amount": 46820.76
+  },
+  {
+   "description": "Marketing collateral refresh",
+   "quantity": 5,
+   "unit_price": 2263.56,
+   "vat_rate": 0.2,
+   "amount": 11317.8
+  },
+  {
+   "description": "Due-diligence memorandum — Project Thornbury",
+   "quantity": 1,
+   "unit_price": 46103.28,
+   "vat_rate": 0.2,
+   "amount": 46103.28
+  }
+ ],
+ "subtotal": 181352.04,
+ "vat_rate": 0.2,
+ "vat_amount": 0,
+ "discount_amount": 0,
+ "total": 181352.04,
+ "payment_terms": "Payable within 14 days",
+ "bank_details": "BNP Paribas | IBAN: FR19 4385 8416 9593 6035 5981 524 | BIC: BNPAFRPPXXX"
+}

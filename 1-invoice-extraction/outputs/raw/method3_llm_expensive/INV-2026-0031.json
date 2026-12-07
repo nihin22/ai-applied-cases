@@ -1,0 +1,37 @@
+{
+ "invoice_id": "INV-2026-0031",
+ "is_credit_note": false,
+ "vendor": "Stratton Oakmont Partners AG",
+ "vendor_address": {
+  "street": "rue du Lac-Caché 42",
+  "postal_code": "1204",
+  "city": "Genève"
+ },
+ "vendor_country": "CH",
+ "recipient": "Thames Gate Capital Partners LLP",
+ "recipient_address": {
+  "street": "91 Gussetry Chambers",
+  "postal_code": "WC2B 6AA",
+  "city": "London"
+ },
+ "recipient_country": "GB",
+ "date": "2026-04-15",
+ "due_date": "2026-04-29",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Legal opinion — cross-border financing",
+   "quantity": 5,
+   "unit_price": 1218.2,
+   "vat_rate": 0.2,
+   "amount": 6091.0
+  }
+ ],
+ "subtotal": 6091.0,
+ "vat_rate": 0.2,
+ "vat_amount": 1218.2,
+ "discount_amount": 304.55,
+ "total": 7004.65,
+ "payment_terms": "Payable within 14 days",
+ "bank_details": "Bank: Raiffeisen Schweiz | IBAN: CH80 0778 8876 6855 5601 7 | BIC: RAIFCH22XXX"
+}

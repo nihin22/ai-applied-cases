@@ -1,0 +1,51 @@
+{
+ "invoice_id": "INV-2026-0027",
+ "is_credit_note": false,
+ "vendor": "Sabre International GmbH",
+ "vendor_address": {
+  "street": "Zinnpfeifferallee 33",
+  "postal_code": "1080",
+  "city": "Wien"
+ },
+ "vendor_country": "AT",
+ "recipient": "Alpenvista Kredit AG",
+ "recipient_address": {
+  "street": "Kirschfeldvorstadt 17",
+  "postal_code": "4052",
+  "city": "Basel"
+ },
+ "recipient_country": "CH",
+ "date": "2026-03-26",
+ "due_date": "2026-04-09",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Architecture review (whiteboarding session)",
+   "quantity": 2,
+   "unit_price": 13350.6,
+   "vat_rate": 0.2,
+   "amount": 26701.2
+  },
+  {
+   "description": "Server maintenance — March 2026",
+   "quantity": 5,
+   "unit_price": 121.3,
+   "vat_rate": 0.2,
+   "amount": 606.5
+  },
+  {
+   "description": "Server colocation fees — rack 14-B",
+   "quantity": 1,
+   "unit_price": 21959.8,
+   "vat_rate": 0.2,
+   "amount": 21959.8
+  }
+ ],
+ "subtotal": 49267.5,
+ "vat_rate": 0.2,
+ "vat_amount": 9853.5,
+ "discount_amount": 3695.06,
+ "total": 55425.94,
+ "payment_terms": "Payable within 14 days",
+ "bank_details": "Bank: Raiffeisenbank Austria | IBAN: AT06 3388 2267 8516 0114 | BIC: RZBAATWWXXX"
+}

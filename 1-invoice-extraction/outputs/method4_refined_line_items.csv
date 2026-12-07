@@ -1,0 +1,207 @@
+﻿invoice_id,line_no,description,quantity,unit_price,vat_rate,amount
+INV-2026-0001,1,Travel expenses (Frankfurt–Zürich),3,26614.40,0.20,79843.20
+INV-2026-0001,2,Software licence renewal — 50 seats,1,9583.60,0.20,9583.60
+INV-2026-0001,3,Executive workshop (2 days),1,2614.80,0.20,2614.80
+INV-2026-0001,4,Hardware procurement — 4 workstations,3,9834.20,0.20,29502.60
+INV-2026-0001,5,Compliance audit preparation (regulations may have changed since),50,185.70,0.20,9285.00
+INV-2026-0001,6,Legal opinion — cross-border financing,1,46646.20,0.20,46646.20
+INV-2026-0001,7,Consulting hours — Senior Partner,1,32740.50,0.20,32740.50
+INV-2026-0002,1,Travel expenses (London–Vienna),2,23279.90,0.20,46559.80
+INV-2026-0002,2,Executive workshop: 'AI Strategy',3,7734.30,0.20,23202.90
+INV-2026-0002,3,Travel expenses (Frankfurt–Zürich),1,47421.00,0.20,47421.00
+INV-2026-0002,4,Retainer fee — ongoing counsel,10,457.30,0.20,4573.00
+INV-2026-0002,5,Cloud infrastructure migration — Phase 2 of 7 (estimated),1,944.00,0.20,944.00
+INV-2026-0002,6,Board meeting facilitation,100,326.50,0.20,32650.00
+INV-2026-0003,1,Cloud infrastructure migration — Phase 2 of 7 (estimated),1,11402.00,0.20,11402.00
+INV-2026-0003,2,Database optimisation retainer — March,100,368.70,0.20,36870.00
+INV-2026-0003,3,Retainer fee — ongoing counsel,1,24079.00,0.20,24079.00
+INV-2026-0003,4,Board meeting facilitation,2,5082.50,0.20,10165.00
+INV-2026-0004,1,Legal opinion — cross-border financing,1,6152.40,0.20,6152.40
+INV-2026-0004,2,Quarterly newsletter design,1,13741.10,0.20,13741.10
+INV-2026-0004,3,Software licence renewal — 50 seats,2,28410.10,0.20,56820.20
+INV-2026-0004,4,Strategic advisory — Q1 2026 (PowerPoints not included),3,36360.40,0.20,109081.20
+INV-2026-0005,1,Quarterly newsletter design,2,30201.70,0.20,60403.40
+INV-2026-0006,1,Marketing collateral refresh,1,5337.20,0.20,5337.20
+INV-2026-0006,2,Board meeting facilitation,5,1516.30,0.20,7581.50
+INV-2026-0007,1,Software licence renewal — 50 seats,1,39758.60,0.20,39758.60
+INV-2026-0007,2,Backup verification (annual),100,128.30,0.20,12830.00
+INV-2026-0007,3,Training materials — onboarding programme,1,36391.50,0.20,36391.50
+INV-2026-0007,4,Travel expenses (London–Vienna),2,2738.70,0.20,5477.40
+INV-2026-0007,5,Quarterly newsletter design,1,23080.60,0.20,23080.60
+INV-2026-0008,1,Penetration testing — scope per SOW 2026-03,1,24420.90,0.20,24420.90
+INV-2026-0008,2,Annual subscription — enterprise tier (unused features included),1,33326.80,0.20,33326.80
+INV-2026-0008,3,Board meeting facilitation,4,11533.50,0.20,46134.00
+INV-2026-0008,4,Consulting hours — Associate,20,214.70,0.20,4294.00
+INV-2026-0008,5,Executive workshop (2 days),3,12873.50,0.20,38620.50
+INV-2026-0008,6,Quarterly newsletter design,1,20864.30,0.20,20864.30
+INV-2026-0009,1,Server colocation fees — rack 14-B,2,42995.20,0.20,85990.40
+INV-2026-0009,2,Quarterly newsletter design,1,1756.80,0.20,1756.80
+INV-2026-0009,3,Hardware procurement — 4 workstations,20,196.20,0.20,3924.00
+INV-2026-0009,4,Annual subscription — enterprise tier (unused features included),5,418.00,0.20,2090.00
+INV-2026-0010,1,"Emergency weekend support call (45 minutes, felt longer)",10,123.20,0.20,1232.00
+INV-2026-0010,2,Compliance audit preparation (regulations may have changed since),1,46465.00,0.20,46465.00
+INV-2026-0010,3,Consulting hours — Senior Partner,3,19670.30,0.20,59010.90
+INV-2026-0010,4,Software licence renewal — 50 seats,1,22360.50,0.20,22360.50
+INV-2026-0010,5,Documentation cleanup (Sisyphean endeavour),2,23033.10,0.20,46066.20
+INV-2026-0010,6,External reviewer honorarium,4,4689.80,0.20,18759.20
+INV-2026-0010,7,Consulting hours — Associate,1,594.60,0.20,594.60
+INV-2026-0011,1,Server colocation fees — rack 14-B,1,5797.30,0.20,5797.30
+INV-2026-0012,1,Due-diligence memorandum — Project Thornbury,10,1098.50,0.20,10985.00
+INV-2026-0012,2,Consulting hours — Senior Partner,1,31453.00,0.20,31453.00
+INV-2026-0012,3,Board meeting facilitation,2,48289.10,0.20,96578.20
+INV-2026-0013,1,Executive workshop (2 days),1,15743.90,0.20,15743.90
+INV-2026-0014,1,SEO audit (Q1 2026),10,-1506.80,0.20,-15068.00
+INV-2026-0014,2,Executive workshop: 'AI Strategy',4,-736.90,0.20,-2947.60
+INV-2026-0014,3,Professional indemnity insurance — pro rata,1,-48335.50,0.20,-48335.50
+INV-2026-0015,1,Consulting hours — Associate,1,30005.60,0.20,30005.60
+INV-2026-0015,2,Due-diligence memorandum — Project Thornbury,1,44823.30,0.20,44823.30
+INV-2026-0015,3,Strategic advisory — Q1 2026 (PowerPoints not included),1,24924.90,0.20,24924.90
+INV-2026-0015,4,Legal opinion — cross-border financing,1,6573.80,0.20,6573.80
+INV-2026-0015,5,Regulatory filing — Companies House,1,6957.90,0.20,6957.90
+INV-2026-0015,6,Quarterly newsletter design,50,399.60,0.20,19980.00
+INV-2026-0016,1,Software licence renewal — 50 seats,2,-42070.90,0.20,-84141.80
+INV-2026-0016,2,Legal opinion — cross-border financing,100,-184.10,0.20,-18410.00
+INV-2026-0016,3,Due-diligence memorandum — Project Thornbury,5,-1999.40,0.20,-9997.00
+INV-2026-0016,4,Consulting hours — Senior Partner,2,-4633.60,0.20,-9267.20
+INV-2026-0017,1,Travel expenses (London–Vienna),5,1940.80,0.20,9704.00
+INV-2026-0017,2,SEO audit (Q1 2026),1,27875.50,0.20,27875.50
+INV-2026-0017,3,Database optimisation retainer — March,10,1310.30,0.20,13103.00
+INV-2026-0017,4,Architecture review (whiteboarding session),1,46564.00,0.20,46564.00
+INV-2026-0017,5,Legal opinion — cross-border financing,1,47659.90,0.20,47659.90
+INV-2026-0018,1,Backup verification (annual),1,13622.60,0.20,13622.60
+INV-2026-0018,2,Travel expenses (Frankfurt–Zürich),50,126.60,0.20,6330.00
+INV-2026-0018,3,Regulatory filing — Companies House,1,48072.20,0.20,48072.20
+INV-2026-0018,4,Server colocation fees — rack 14-B,1,35270.10,0.20,35270.10
+INV-2026-0018,5,Architecture review (whiteboarding session),50,303.60,0.20,15180.00
+INV-2026-0018,6,Software licence renewal — 50 seats,2,23857.70,0.20,47715.40
+INV-2026-0018,7,"Emergency weekend support call (45 minutes, felt longer)",1,18435.60,0.20,18435.60
+INV-2026-0018,8,Executive workshop: 'AI Strategy',1,6596.30,0.20,6596.30
+INV-2026-0019,1,SEO audit (Q1 2026),10,1411.30,0.20,14113.00
+INV-2026-0019,2,Consulting hours — Associate,1,16278.90,0.20,16278.90
+INV-2026-0019,3,Documentation cleanup (Sisyphean endeavour),50,265.70,0.20,13285.00
+INV-2026-0019,4,"Translation services (EN ↔ DE, 12k words)",2,33932.70,0.20,67865.40
+INV-2026-0020,1,Travel expenses (Frankfurt–Zürich),1,19961.00,0.00,19961.00
+INV-2026-0020,2,Database optimisation retainer — March,5,793.50,0.00,3967.50
+INV-2026-0020,3,Retainer fee — ongoing counsel,4,37716.10,0.00,150864.40
+INV-2026-0020,4,Server maintenance — March 2026,4,33219.10,0.00,132876.40
+INV-2026-0020,5,Consulting hours — Senior Partner,1,12345.40,0.00,12345.40
+INV-2026-0020,6,Annual subscription — enterprise tier (unused features included),5,203.10,0.00,1015.50
+INV-2026-0021,1,Travel expenses (London–Vienna),10,430.30,0.20,4303.00
+INV-2026-0021,2,Database optimisation retainer — March,3,37804.70,0.20,113414.10
+INV-2026-0021,3,Board meeting facilitation,2,35657.30,0.20,71314.60
+INV-2026-0021,4,Training materials — onboarding programme,1,23048.20,0.20,23048.20
+INV-2026-0021,5,External reviewer honorarium,1,47971.30,0.20,47971.30
+INV-2026-0022,1,Executive workshop: 'AI Strategy',1,41070.10,0.20,41070.10
+INV-2026-0022,2,Compliance audit preparation (regulations may have changed since),50,189.30,0.20,9465.00
+INV-2026-0022,3,Annual subscription — enterprise tier (unused features included),5,1093.30,0.20,5466.50
+INV-2026-0022,4,Executive workshop (2 days),10,203.60,0.20,2036.00
+INV-2026-0022,5,Incident response (post-mortem deliverable pending),1,7518.50,0.20,7518.50
+INV-2026-0022,6,Penetration testing — scope per SOW 2026-03,4,29751.30,0.20,119005.20
+INV-2026-0023,1,Executive workshop (2 days),1,41452.70,0.20,41452.70
+INV-2026-0023,2,Server maintenance — March 2026,10,138.60,0.20,1386.00
+INV-2026-0023,3,Executive workshop: 'AI Strategy',1,24855.60,0.20,24855.60
+INV-2026-0023,4,Cloud infrastructure migration — Phase 2 of 7 (estimated),1,15152.50,0.20,15152.50
+INV-2026-0023,5,Database optimisation retainer — March,3,15943.40,0.20,47830.20
+INV-2026-0023,6,Quarterly newsletter design,2,17083.30,0.20,34166.60
+INV-2026-0023,7,"Emergency weekend support call (45 minutes, felt longer)",1,21835.70,0.20,21835.70
+INV-2026-0023,8,Retainer fee — ongoing counsel,10,1842.80,0.20,18428.00
+INV-2026-0024,1,Photocopier toner (see framework agreement),100,75.90,0.20,7590.00
+INV-2026-0025,1,Legal opinion — cross-border financing,1,11303.20,0.20,11303.20
+INV-2026-0026,1,Executive workshop: 'AI Strategy',2,7817.50,0.20,15635.00
+INV-2026-0026,2,Quarterly newsletter design,4,23332.10,0.20,93328.40
+INV-2026-0026,3,Retainer fee — ongoing counsel,3,17856.60,0.20,53569.80
+INV-2026-0026,4,Marketing collateral refresh,2,44296.60,0.20,88593.20
+INV-2026-0026,5,Board meeting facilitation,3,29914.10,0.20,89742.30
+INV-2026-0027,1,Architecture review (whiteboarding session),2,13350.60,0.20,26701.20
+INV-2026-0027,2,Server maintenance — March 2026,5,121.30,0.20,606.50
+INV-2026-0027,3,Server colocation fees — rack 14-B,1,21959.80,0.20,21959.80
+INV-2026-0028,1,Database optimisation retainer — March,2,5187.20,0.20,10374.40
+INV-2026-0028,2,Software licence renewal — 50 seats,20,455.80,0.20,9116.00
+INV-2026-0029,1,Photocopier toner (see framework agreement),20,369.90,0.20,7398.00
+INV-2026-0030,1,Executive workshop: 'AI Strategy',2,16245.80,0.20,32491.60
+INV-2026-0030,2,Incident response (post-mortem deliverable pending),10,1199.30,0.20,11993.00
+INV-2026-0030,3,Quarterly newsletter design,20,435.50,0.20,8710.00
+INV-2026-0030,4,Consulting hours — Senior Partner,50,427.60,0.20,21380.00
+INV-2026-0031,1,Legal opinion — cross-border financing,5,1218.20,0.20,6091.00
+INV-2026-0032,1,SEO audit (Q1 2026),3,39999.30,0.20,119997.90
+INV-2026-0032,2,Backup verification (annual),50,455.40,0.20,22770.00
+INV-2026-0032,3,Documentation cleanup (Sisyphean endeavour),50,277.10,0.20,13855.00
+INV-2026-0032,4,"Translation services (EN ↔ DE, 12k words)",1,39578.10,0.20,39578.10
+INV-2026-0032,5,Executive workshop: 'AI Strategy',2,30353.10,0.20,60706.20
+INV-2026-0032,6,Software licence renewal — 50 seats,2,4495.10,0.20,8990.20
+INV-2026-0033,1,Cloud infrastructure migration — Phase 2 of 7 (estimated),1,33622.10,0.20,33622.10
+INV-2026-0033,2,Consulting hours — Associate,1,30636.40,0.20,30636.40
+INV-2026-0033,3,Legal opinion — cross-border financing,1,39017.30,0.20,39017.30
+INV-2026-0033,4,Marketing collateral refresh,5,1886.30,0.20,9431.50
+INV-2026-0033,5,Due-diligence memorandum — Project Thornbury,1,38419.40,0.20,38419.40
+INV-2026-0034,1,Software licence renewal — 50 seats,1,34589.70,0.20,34589.70
+INV-2026-0034,2,Photocopier toner (see framework agreement),100,268.80,0.20,26880.00
+INV-2026-0034,3,Travel expenses (London–Vienna),4,46752.50,0.20,187010.00
+INV-2026-0034,4,Quarterly newsletter design,3,37731.80,0.20,113195.40
+INV-2026-0035,1,Consulting hours — Senior Partner,10,526.50,0.20,5265.00
+INV-2026-0035,2,Quarterly newsletter design,1,11364.30,0.20,11364.30
+INV-2026-0036,1,Backup verification (annual),20,438.10,0.20,8762.00
+INV-2026-0036,2,External reviewer honorarium,3,34367.70,0.20,103103.10
+INV-2026-0036,3,Marketing collateral refresh,1,15071.00,0.20,15071.00
+INV-2026-0036,4,Compliance audit preparation (regulations may have changed since),10,1468.10,0.20,14681.00
+INV-2026-0037,1,Data room hosting — February 2026,1,13901.70,0.20,13901.70
+INV-2026-0037,2,Training materials — onboarding programme,1,15785.50,0.20,15785.50
+INV-2026-0037,3,Software licence renewal — 50 seats,1,19778.80,0.20,19778.80
+INV-2026-0037,4,Due-diligence memorandum — Project Thornbury,5,488.30,0.20,2441.50
+INV-2026-0038,1,Regulatory filing — Companies House,10,321.70,0.20,3217.00
+INV-2026-0038,2,Photocopier toner (see framework agreement),1,45552.40,0.20,45552.40
+INV-2026-0038,3,"Translation services (EN ↔ DE, 12k words)",1,24651.50,0.20,24651.50
+INV-2026-0038,4,Database optimisation retainer — March,1,16860.80,0.20,16860.80
+INV-2026-0038,5,Marketing collateral refresh,2,45082.40,0.20,90164.80
+INV-2026-0038,6,Travel expenses (London–Vienna),10,1291.70,0.20,12917.00
+INV-2026-0038,7,Documentation cleanup (Sisyphean endeavour),4,29732.20,0.20,118928.80
+INV-2026-0038,8,Consulting hours — Associate,1,6089.20,0.20,6089.20
+INV-2026-0039,1,"Translation services (EN ↔ DE, 12k words)",50,296.90,0.20,14845.00
+INV-2026-0039,2,Consulting hours — Senior Partner,1,9483.80,0.20,9483.80
+INV-2026-0040,1,External reviewer honorarium,3,14664.50,0.20,43993.50
+INV-2026-0040,2,Executive workshop (2 days),4,43015.30,0.20,172061.20
+INV-2026-0040,3,Consulting hours — Associate,4,167.90,0.20,671.60
+INV-2026-0040,4,Photocopier toner (see framework agreement),4,42014.60,0.20,168058.40
+INV-2026-0040,5,Professional indemnity insurance — pro rata,1,23608.10,0.20,23608.10
+INV-2026-0041,1,"Emergency weekend support call (45 minutes, felt longer)",10,1989.20,0.20,19892.00
+INV-2026-0041,2,Strategic advisory — Q1 2026 (PowerPoints not included),1,31701.70,0.20,31701.70
+INV-2026-0041,3,Compliance audit preparation (regulations may have changed since),20,464.60,0.20,9292.00
+INV-2026-0041,4,Penetration testing — scope per SOW 2026-03,1,29570.60,0.20,29570.60
+INV-2026-0041,5,"Translation services (EN ↔ DE, 12k words)",50,250.20,0.20,12510.00
+INV-2026-0041,6,Retainer fee — ongoing counsel,1,29554.30,0.20,29554.30
+INV-2026-0042,1,Annual subscription — enterprise tier (unused features included),5,676.80,0.20,3384.00
+INV-2026-0042,2,Travel expenses (London–Vienna),1,34559.30,0.20,34559.30
+INV-2026-0042,3,External reviewer honorarium,10,829.50,0.20,8295.00
+INV-2026-0042,4,Consulting hours — Associate,1,37063.40,0.20,37063.40
+INV-2026-0043,1,Regulatory filing — Companies House,3,46484.40,0.20,139453.20
+INV-2026-0043,2,Database optimisation retainer — March,4,29548.10,0.20,118192.40
+INV-2026-0043,3,Software licence renewal — 50 seats,1,46746.70,0.20,46746.70
+INV-2026-0043,4,"Translation services (EN ↔ DE, 12k words)",1,20345.10,0.20,20345.10
+INV-2026-0043,5,Documentation cleanup (Sisyphean endeavour),1,18305.80,0.20,18305.80
+INV-2026-0043,6,Server colocation fees — rack 14-B,1,7268.50,0.20,7268.50
+INV-2026-0043,7,Marketing collateral refresh,4,45031.10,0.20,180124.40
+INV-2026-0043,8,Consulting hours — Associate,1,8762.00,0.20,8762.00
+INV-2026-0044,1,Data room hosting — February 2026,2,334.60,0.20,669.20
+INV-2026-0044,2,Penetration testing — scope per SOW 2026-03,1,46049.70,0.10,46049.70
+INV-2026-0044,3,Consulting hours — Associate,10,281.20,0.10,2812.00
+INV-2026-0044,4,Training materials — onboarding programme,3,16585.80,0.20,49757.40
+INV-2026-0044,5,Backup verification (annual),1,18889.60,0.20,18889.60
+INV-2026-0045,1,Documentation cleanup (Sisyphean endeavour),3,46547.90,0.20,139643.70
+INV-2026-0045,2,Travel expenses (London–Vienna),50,80.30,0.20,4015.00
+INV-2026-0045,3,Retainer fee — ongoing counsel,4,35489.70,0.20,141958.80
+INV-2026-0045,4,Compliance audit preparation (regulations may have changed since),4,14287.70,0.20,57150.80
+INV-2026-0046,1,Marketing collateral refresh,3,28238.70,0.20,84716.10
+INV-2026-0046,2,Cloud infrastructure migration — Phase 2 of 7 (estimated),3,3615.90,0.20,10847.70
+INV-2026-0046,3,Backup verification (annual),4,43202.80,0.20,172811.20
+INV-2026-0046,4,Strategic advisory — Q1 2026 (PowerPoints not included),5,807.10,0.20,4035.50
+INV-2026-0046,5,Executive workshop: 'AI Strategy',2,49758.10,0.20,99516.20
+INV-2026-0047,1,Server maintenance — March 2026,100,328.60,0.20,32860.00
+INV-2026-0047,2,Travel expenses (London–Vienna),1,39789.90,0.20,39789.90
+INV-2026-0047,3,Retainer fee — ongoing counsel,1,43902.00,0.20,43902.00
+INV-2026-0048,1,External reviewer honorarium,1,29973.20,0.20,29973.20
+INV-2026-0048,2,SEO audit (Q1 2026),2,15244.70,0.20,30489.40
+INV-2026-0048,3,Marketing collateral refresh,5,308.40,0.20,1542.00
+INV-2026-0049,1,Backup verification (annual),10,557.50,0.20,5575.00
+INV-2026-0050,1,Training materials — onboarding programme,1,40427.30,0.20,40427.30
+INV-2026-0050,2,Regulatory filing — Companies House,1,28088.10,0.20,28088.10
+INV-2026-0050,3,Cloud infrastructure migration — Phase 2 of 7 (estimated),3,29070.20,0.20,87210.60

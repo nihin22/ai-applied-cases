@@ -1,0 +1,184 @@
+﻿invoice_id,level,field,expected,extracted,variant_vat_variant,variant_discount_variant,variant_number_format,variant_layout,variant_consistency,variant_edge_case
+INV-2026-0002,invoice,total,183313.83,188813.24,implicit_no_rate,explicit_percentage,swiss,table,total_error,none
+INV-2026-0003,invoice,bank_details,HSBC UK | IBAN: GB61 0136 3964 9965 6502 82 | BIC: HBUKGB4BXXX,Bank: HSBC UK | IBAN: GB61 0136 3964 9965 6502 82 | BIC: HBUKGB4BXXX,explicit_excluded,trade_terms,swiss,mixed,correct,none
+INV-2026-0004,invoice,total,222953.88,218494.80,explicit_excluded,trade_terms,german,table,total_error,none
+INV-2026-0004,invoice,bank_details,Bank Austria | IBAN: AT88 1954 3276 2301 3199 | BIC: BKAUATWWXXX,Bank: Bank Austria | IBAN: AT88 1954 3276 2301 3199 | BIC: BKAUATWWXXX,explicit_excluded,trade_terms,german,table,total_error,none
+INV-2026-0005,invoice,bank_details,Commerzbank | IBAN: DE74 1752 5303 7249 7477 48 | BIC: COBADEFFXXX,Bank: Commerzbank | IBAN: DE74 1752 5303 7249 7477 48 | BIC: COBADEFFXXX,implicit_rate_stated,explicit_amount,german,paragraph,correct,single_item
+INV-2026-0006,invoice,subtotal,12918.70,15507.44,explicit_included,explicit_percentage,english,table,subtotal_error,none
+INV-2026-0006,invoice,vat_amount,2583.74,0.00,explicit_included,explicit_percentage,english,table,subtotal_error,none
+INV-2026-0006,line,line1_unit_price,5337.20,6404.64,explicit_included,explicit_percentage,english,table,subtotal_error,none
+INV-2026-0006,line,line1_amount,5337.20,6404.64,explicit_included,explicit_percentage,english,table,subtotal_error,none
+INV-2026-0006,line,line2_unit_price,1516.30,1819.56,explicit_included,explicit_percentage,english,table,subtotal_error,none
+INV-2026-0006,line,line2_amount,7581.50,9097.80,explicit_included,explicit_percentage,english,table,subtotal_error,none
+INV-2026-0007,invoice,bank_details,HSBC UK | IBAN: GB46 3948 0242 2322 9834 76 | BIC: HBUKGB4BXXX,Bank: HSBC UK | IBAN: GB46 3948 0242 2322 9834 76 | BIC: HBUKGB4BXXX,implicit_no_rate,obfuscated,german,paragraph,correct,none
+INV-2026-0010,invoice,bank_details,Barclays | IBAN: GB10 4886 3703 5516 1208 91 | BIC: BARCGB22XXX,Bank: Barclays | IBAN: GB10 4886 3703 5516 1208 91 | BIC: BARCGB22XXX,explicit_excluded,explicit_percentage,german,table,correct,none
+INV-2026-0011,invoice,subtotal,5797.30,5807.30,explicit_excluded,explicit_amount,english,paragraph,subtotal_error,single_item
+INV-2026-0011,invoice,bank_details,Bank Austria | IBAN: AT40 5740 1644 5150 3816 | BIC: BKAUATWWXXX,Bank: Bank Austria | IBAN: AT40 5740 1644 5150 3816 | BIC: BKAUATWWXXX,explicit_excluded,explicit_amount,english,paragraph,subtotal_error,single_item
+INV-2026-0012,invoice,total,159868.63,163066.00,implicit_no_rate,explicit_amount,german,table,total_error,none
+INV-2026-0013,invoice,subtotal,15743.90,18882.68,explicit_included,none,german,paragraph,subtotal_error,none
+INV-2026-0013,invoice,vat_amount,3148.78,0.00,explicit_included,none,german,paragraph,subtotal_error,none
+INV-2026-0013,line,line1_unit_price,15743.90,18892.68,explicit_included,none,german,paragraph,subtotal_error,none
+INV-2026-0013,line,line1_amount,15743.90,18892.68,explicit_included,none,german,paragraph,subtotal_error,none
+INV-2026-0015,invoice,subtotal,133265.50,159928.60,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,invoice,vat_rate,0.20,0.00,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,invoice,vat_amount,26653.10,0.00,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line1_unit_price,30005.60,36006.72,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line1_vat_rate,0.20,0.00,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line1_amount,30005.60,36006.72,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line2_unit_price,44823.30,53787.96,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line2_vat_rate,0.20,0.00,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line2_amount,44823.30,53787.96,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line3_unit_price,24924.90,29909.88,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line3_vat_rate,0.20,0.00,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line3_amount,24924.90,29909.88,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line4_unit_price,6573.80,7888.56,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line4_vat_rate,0.20,0.00,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line4_amount,6573.80,7888.56,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line5_unit_price,6957.90,8349.48,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line5_vat_rate,0.20,0.00,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line5_amount,6957.90,8349.48,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line6_unit_price,399.60,479.52,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line6_vat_rate,0.20,0.00,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0015,line,line6_amount,19980.00,23976.00,explicit_included,none,german,mixed,subtotal_error,none
+INV-2026-0016,invoice,total,-146179.20,-144717.41,explicit_excluded,none,swiss,table,total_error,credit_note
+INV-2026-0016,invoice,bank_details,HSBC UK | IBAN: GB07 1357 9685 5164 3596 79 | BIC: HBUKGB4BXXX,Bank: HSBC UK | IBAN: GB07 1357 9685 5164 3596 79 | BIC: HBUKGB4BXXX,explicit_excluded,none,swiss,table,total_error,credit_note
+INV-2026-0018,invoice,subtotal,191222.20,229416.64,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,invoice,vat_amount,38244.44,0.00,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line1_unit_price,13622.60,16347.12,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line1_amount,13622.60,16347.12,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line2_unit_price,126.60,151.92,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line2_amount,6330.00,7596.00,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line3_unit_price,48072.20,57686.64,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line3_amount,48072.20,57686.64,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line4_unit_price,35270.10,42324.12,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line4_amount,35270.10,42324.12,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line5_unit_price,303.60,364.32,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line5_amount,15180.00,18216.00,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line6_unit_price,23857.70,28629.24,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line6_amount,47715.40,57258.48,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line7_unit_price,18435.60,22122.72,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line7_amount,18435.60,22122.72,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line8_unit_price,6596.30,7915.56,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0018,line,line8_amount,6596.30,7915.56,explicit_included,trade_terms,english,paragraph,subtotal_error,none
+INV-2026-0019,invoice,bank_details,HSBC UK | IBAN: GB90 4630 1359 9738 4504 17 | BIC: HBUKGB4BXXX,Bank: HSBC UK | IBAN: GB90 4630 1359 9738 4504 17 | BIC: HBUKGB4BXXX,implicit_no_rate,explicit_amount,swiss,mixed,correct,none
+INV-2026-0020,invoice,bank_details,HSBC UK | IBAN: GB33 6619 2995 6320 3116 09 | BIC: HBUKGB4BXXX,Bank: HSBC UK | IBAN: GB33 6619 2995 6320 3116 09 | BIC: HBUKGB4BXXX,implicit_rate_stated,none,english,table,correct,reverse_charge
+INV-2026-0021,invoice,subtotal,260051.20,260061.20,implicit_rate_stated,trade_terms,english,mixed,subtotal_error,none
+INV-2026-0023,invoice,subtotal,205107.30,246128.76,explicit_included,none,german,table,correct,none
+INV-2026-0023,invoice,vat_amount,41021.46,0.00,explicit_included,none,german,table,correct,none
+INV-2026-0023,invoice,bank_details,Lloyds Bank | IBAN: GB82 1098 6934 0548 1966 20 | BIC: LOYDGB21XXX,Bank: Lloyds Bank | IBAN: GB82 1098 6934 0548 1966 20 | BIC: LOYDGB21XXX,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line1_unit_price,41452.70,49743.24,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line1_amount,41452.70,49743.24,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line2_unit_price,138.60,166.32,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line2_amount,1386.00,1663.20,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line3_unit_price,24855.60,29826.72,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line3_amount,24855.60,29826.72,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line4_unit_price,15152.50,18183.00,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line4_amount,15152.50,18183.00,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line5_unit_price,15943.40,19132.08,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line5_amount,47830.20,57396.24,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line6_unit_price,17083.30,20499.96,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line6_amount,34166.60,40999.92,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line7_unit_price,21835.70,26202.84,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line7_amount,21835.70,26202.84,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line8_unit_price,1842.80,2211.36,explicit_included,none,german,table,correct,none
+INV-2026-0023,line,line8_amount,18428.00,22113.60,explicit_included,none,german,table,correct,none
+INV-2026-0024,invoice,subtotal,7590.00,7600.00,implicit_rate_stated,explicit_percentage,swiss,paragraph,subtotal_error,single_item
+INV-2026-0024,invoice,bank_details,Crédit Agricole | IBAN: FR83 6615 4793 6466 4411 2750 174 | BIC: AGRIFRPPXXX,Bank: Crédit Agricole | IBAN: FR83 6615 4793 6466 4411 2750 174 | BIC: AGRIFRPPXXX,implicit_rate_stated,explicit_percentage,swiss,paragraph,subtotal_error,single_item
+INV-2026-0025,invoice,total,13563.84,13156.92,implicit_rate_stated,none,swiss,table,total_error,none
+INV-2026-0025,invoice,bank_details,Erste Bank | IBAN: AT62 8498 0554 9039 2096 | BIC: GIBAATWWXXX,Bank: Erste Bank | IBAN: AT62 8498 0554 9039 2096 | BIC: GIBAATWWXXX,implicit_rate_stated,none,swiss,table,total_error,none
+INV-2026-0026,invoice,total,391999.00,384159.02,explicit_excluded,explicit_percentage,german,table,total_error,none
+INV-2026-0026,invoice,bank_details,Sparkasse | IBAN: DE82 7076 3049 1451 3074 80 | BIC: SPKADEFFXXX,Bank: Sparkasse | IBAN: DE82 7076 3049 1451 3074 80 | BIC: SPKADEFFXXX,explicit_excluded,explicit_percentage,german,table,total_error,none
+INV-2026-0027,invoice,bank_details,Raiffeisenbank Austria | IBAN: AT06 3388 2267 8516 0114 | BIC: RZBAATWWXXX,Bank: Raiffeisenbank Austria | IBAN: AT06 3388 2267 8516 0114 | BIC: RZBAATWWXXX,implicit_no_rate,obfuscated,german,mixed,correct,none
+INV-2026-0028,invoice,bank_details,Lloyds Bank | IBAN: GB68 9888 7694 7514 8870 00 | BIC: LOYDGB21XXX,Bank: Lloyds Bank | IBAN: GB68 9888 7694 7514 8870 00 | BIC: LOYDGB21XXX,implicit_no_rate,none,swiss,table,correct,none
+INV-2026-0029,invoice,subtotal,7398.00,8877.60,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0029,invoice,vat_rate,0.20,0.00,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0029,invoice,vat_amount,1479.60,0.00,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0029,line,line1_unit_price,369.90,443.88,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0029,line,line1_vat_rate,0.20,0.00,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0029,line,line1_amount,7398.00,8877.60,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0030,invoice,total,83896.42,82218.49,explicit_excluded,obfuscated,swiss,mixed,total_error,none
+INV-2026-0031,invoice,bank_details,Raiffeisen Schweiz | IBAN: CH80 0778 8876 6855 5601 7 | BIC: RAIFCH22XXX,Bank: Raiffeisen Schweiz | IBAN: CH80 0778 8876 6855 5601 7 | BIC: RAIFCH22XXX,implicit_no_rate,explicit_percentage,swiss,mixed,correct,none
+INV-2026-0032,invoice,subtotal,265897.40,265907.40,implicit_no_rate,explicit_amount,german,mixed,subtotal_error,none
+INV-2026-0032,invoice,bank_details,Crédit Agricole | IBAN: FR52 2349 4762 4696 6031 2873 031 | BIC: AGRIFRPPXXX,Bank: Crédit Agricole | IBAN: FR52 2349 4762 4696 6031 2873 031 | BIC: AGRIFRPPXXX,implicit_no_rate,explicit_amount,german,mixed,subtotal_error,none
+INV-2026-0033,invoice,subtotal,151126.70,181352.04,explicit_included,none,german,table,correct,none
+INV-2026-0033,invoice,vat_amount,30225.34,0.00,explicit_included,none,german,table,correct,none
+INV-2026-0033,line,line1_unit_price,33622.10,40346.52,explicit_included,none,german,table,correct,none
+INV-2026-0033,line,line1_amount,33622.10,40346.52,explicit_included,none,german,table,correct,none
+INV-2026-0033,line,line2_unit_price,30636.40,36763.68,explicit_included,none,german,table,correct,none
+INV-2026-0033,line,line2_amount,30636.40,36763.68,explicit_included,none,german,table,correct,none
+INV-2026-0033,line,line3_unit_price,39017.30,46820.76,explicit_included,none,german,table,correct,none
+INV-2026-0033,line,line3_amount,39017.30,46820.76,explicit_included,none,german,table,correct,none
+INV-2026-0033,line,line4_unit_price,1886.30,2263.56,explicit_included,none,german,table,correct,none
+INV-2026-0033,line,line4_amount,9431.50,11317.80,explicit_included,none,german,table,correct,none
+INV-2026-0033,line,line5_unit_price,38419.40,46103.28,explicit_included,none,german,table,correct,none
+INV-2026-0033,line,line5_amount,38419.40,46103.28,explicit_included,none,german,table,correct,none
+INV-2026-0034,invoice,subtotal,361675.10,434010.12,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,invoice,vat_rate,0.20,0.00,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,invoice,vat_amount,72335.02,0.00,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,invoice,bank_details,Barclays | IBAN: GB03 0671 4606 3958 7528 22 | BIC: BARCGB22XXX,Bank: Barclays | IBAN: GB03 0671 4606 3958 7528 22 | BIC: BARCGB22XXX,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,line,line1_unit_price,34589.70,41507.64,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,line,line1_vat_rate,0.20,0.00,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,line,line1_amount,34589.70,41507.64,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,line,line2_unit_price,268.80,322.56,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,line,line2_vat_rate,0.20,0.00,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,line,line2_amount,26880.00,32256.00,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,line,line3_unit_price,46752.50,56103.00,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,line,line3_vat_rate,0.20,0.00,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,line,line3_amount,187010.00,224412.00,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,line,line4_unit_price,37731.80,45278.16,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,line,line4_vat_rate,0.20,0.00,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0034,line,line4_amount,113195.40,135834.48,explicit_included,none,swiss,mixed,correct,none
+INV-2026-0035,invoice,subtotal,16629.30,16679.30,implicit_rate_stated,none,german,table,subtotal_error,none
+INV-2026-0036,invoice,bank_details,Lloyds Bank | IBAN: GB26 5645 7098 8902 6936 79 | BIC: LOYDGB21XXX,Bank: Lloyds Bank | IBAN: GB26 5645 7098 8902 6936 79 | BIC: LOYDGB21XXX,implicit_no_rate,none,english,mixed,correct,none
+INV-2026-0037,invoice,bank_details,HSBC UK | IBAN: GB14 6759 3441 9123 0726 92 | BIC: HBUKGB4BXXX,Bank: HSBC UK | IBAN: GB14 6759 3441 9123 0726 92 | BIC: HBUKGB4BXXX,implicit_rate_stated,none,swiss,table,correct,none
+INV-2026-0038,invoice,total,366138.72,362477.33,implicit_no_rate,explicit_percentage,swiss,paragraph,total_error,none
+INV-2026-0038,invoice,bank_details,BNP Paribas | IBAN: FR26 4743 3848 2279 7519 6871 936 | BIC: BNPAFRPPXXX,Bank: BNP Paribas | IBAN: FR26 4743 3848 2279 7519 6871 936 | BIC: BNPAFRPPXXX,implicit_no_rate,explicit_percentage,swiss,paragraph,total_error,none
+INV-2026-0039,invoice,bank_details,Lloyds Bank | IBAN: GB73 1015 9436 7370 1777 38 | BIC: LOYDGB21XXX,Bank: Lloyds Bank | IBAN: GB73 1015 9436 7370 1777 38 | BIC: LOYDGB21XXX,implicit_no_rate,none,english,paragraph,correct,none
+INV-2026-0040,invoice,subtotal,408392.80,490071.36,explicit_included,none,german,table,total_error,none
+INV-2026-0040,invoice,vat_amount,81678.56,0.00,explicit_included,none,german,table,total_error,none
+INV-2026-0040,invoice,total,490071.36,499872.79,explicit_included,none,german,table,total_error,none
+INV-2026-0040,invoice,bank_details,HSBC UK | IBAN: GB66 4579 3810 0589 5047 59 | BIC: HBUKGB4BXXX,Bank: HSBC UK | IBAN: GB66 4579 3810 0589 5047 59 | BIC: HBUKGB4BXXX,explicit_included,none,german,table,total_error,none
+INV-2026-0040,line,line1_unit_price,14664.50,17597.40,explicit_included,none,german,table,total_error,none
+INV-2026-0040,line,line1_amount,43993.50,52792.20,explicit_included,none,german,table,total_error,none
+INV-2026-0040,line,line2_unit_price,43015.30,51618.36,explicit_included,none,german,table,total_error,none
+INV-2026-0040,line,line2_amount,172061.20,206473.44,explicit_included,none,german,table,total_error,none
+INV-2026-0040,line,line3_unit_price,167.90,201.48,explicit_included,none,german,table,total_error,none
+INV-2026-0040,line,line3_amount,671.60,805.92,explicit_included,none,german,table,total_error,none
+INV-2026-0040,line,line4_unit_price,42014.60,50417.52,explicit_included,none,german,table,total_error,none
+INV-2026-0040,line,line4_amount,168058.40,201670.08,explicit_included,none,german,table,total_error,none
+INV-2026-0040,line,line5_unit_price,23608.10,28329.72,explicit_included,none,german,table,total_error,none
+INV-2026-0040,line,line5_amount,23608.10,28329.72,explicit_included,none,german,table,total_error,none
+INV-2026-0041,invoice,subtotal,132520.60,159024.72,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,invoice,vat_amount,26504.12,0.00,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,invoice,total,159024.72,154253.98,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,line,line1_unit_price,1989.20,2387.04,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,line,line1_amount,19892.00,23870.40,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,line,line2_unit_price,31701.70,38042.04,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,line,line2_amount,31701.70,38042.04,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,line,line3_unit_price,464.60,557.52,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,line,line3_amount,9292.00,11150.40,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,line,line4_unit_price,29570.60,35484.72,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,line,line4_amount,29570.60,35484.72,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,line,line5_unit_price,250.20,300.24,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,line,line5_amount,12510.00,15012.00,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,line,line6_unit_price,29554.30,35465.16,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0041,line,line6_amount,29554.30,35465.16,explicit_included,none,swiss,paragraph,total_error,none
+INV-2026-0042,invoice,bank_details,Lloyds Bank | IBAN: GB32 5645 9225 4202 6356 00 | BIC: LOYDGB21XXX,Bank: Lloyds Bank | IBAN: GB32 5645 9225 4202 6356 00 | BIC: LOYDGB21XXX,explicit_excluded,obfuscated,german,paragraph,correct,none
+INV-2026-0042,line,line2_description,Travel expenses (London–Vienna),For Travel expenses (London–Vienna),explicit_excluded,obfuscated,german,paragraph,correct,none
+INV-2026-0042,line,line4_description,Consulting hours — Associate,For Consulting hours — Associate,explicit_excluded,obfuscated,german,paragraph,correct,none
+INV-2026-0043,invoice,bank_details,UBS | IBAN: CH68 0125 9778 3946 9865 6 | BIC: UBSWCHZH80A,Bank: UBS | IBAN: CH68 0125 9778 3946 9865 6 | BIC: UBSWCHZH80A,implicit_rate_stated,none,english,paragraph,correct,none
+INV-2026-0043,line,line3_description,Software licence renewal — 50 seats,For Software licence renewal — 50 seats,implicit_rate_stated,none,english,paragraph,correct,none
+INV-2026-0043,line,line4_description,"Translation services (EN ↔ DE, 12k words)","For Translation services (EN ↔ DE, 12k words)",implicit_rate_stated,none,english,paragraph,correct,none
+INV-2026-0043,line,line5_description,Documentation cleanup (Sisyphean endeavour),For Documentation cleanup (Sisyphean endeavour),implicit_rate_stated,none,english,paragraph,correct,none
+INV-2026-0043,line,line6_description,Server colocation fees — rack 14-B,For Server colocation fees — rack 14-B,implicit_rate_stated,none,english,paragraph,correct,none
+INV-2026-0043,line,line8_description,Consulting hours — Associate,For Consulting hours — Associate,implicit_rate_stated,none,english,paragraph,correct,none
+INV-2026-0044,invoice,subtotal,118177.90,118167.90,implicit_rate_stated,obfuscated,swiss,paragraph,subtotal_error,mixed_vat
+INV-2026-0044,invoice,vat_rate,,0.20,implicit_rate_stated,obfuscated,swiss,paragraph,subtotal_error,mixed_vat
+INV-2026-0044,invoice,bank_details,Barclays | IBAN: GB36 3687 7371 5809 7097 82 | BIC: BARCGB22XXX,Bank: Barclays | IBAN: GB36 3687 7371 5809 7097 82 | BIC: BARCGB22XXX,implicit_rate_stated,obfuscated,swiss,paragraph,subtotal_error,mixed_vat
+INV-2026-0044,line,line2_description,Penetration testing — scope per SOW 2026-03,For Penetration testing — scope per SOW 2026-03,implicit_rate_stated,obfuscated,swiss,paragraph,subtotal_error,mixed_vat
+INV-2026-0044,line,line5_description,Backup verification (annual),For Backup verification (annual),implicit_rate_stated,obfuscated,swiss,paragraph,subtotal_error,mixed_vat
+INV-2026-0045,invoice,total,411321.96,398982.30,implicit_no_rate,none,english,table,total_error,none
+INV-2026-0047,invoice,bank_details,HSBC UK | IBAN: GB86 9604 8708 9703 2785 09 | BIC: HBUKGB4BXXX,Bank: HSBC UK | IBAN: GB86 9604 8708 9703 2785 09 | BIC: HBUKGB4BXXX,implicit_no_rate,none,german,paragraph,subtotal_error,none
+INV-2026-0047,line,line2_description,Travel expenses (London–Vienna),For Travel expenses (London–Vienna),implicit_no_rate,none,german,paragraph,subtotal_error,none
+INV-2026-0047,line,line3_description,Retainer fee — ongoing counsel,For Retainer fee — ongoing counsel,implicit_no_rate,none,german,paragraph,subtotal_error,none
+INV-2026-0048,invoice,bank_details,Deutsche Bank | IBAN: DE27 0952 7986 1287 8661 53 | BIC: DEUTDEFFXXX,Bank: Deutsche Bank | IBAN: DE27 0952 7986 1287 8661 53 | BIC: DEUTDEFFXXX,explicit_excluded,explicit_amount,german,paragraph,correct,none

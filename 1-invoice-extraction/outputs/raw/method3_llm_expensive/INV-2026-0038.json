@@ -1,0 +1,86 @@
+{
+ "invoice_id": "INV-2026-0038",
+ "is_credit_note": false,
+ "vendor": "Weyland-Yutani Europe S.A.",
+ "vendor_address": {
+  "street": "23 rue de la Croix-Brisée",
+  "postal_code": "75001",
+  "city": "Paris"
+ },
+ "vendor_country": "FR",
+ "recipient": "Instituto Meridiano Tecnológico S.L.",
+ "recipient_address": {
+  "street": "Calle de las Alamedas Viejas 28",
+  "postal_code": "28013",
+  "city": "Madrid"
+ },
+ "recipient_country": "ES",
+ "date": "2026-02-14",
+ "due_date": "2026-02-28",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Regulatory filing — Companies House",
+   "quantity": 10,
+   "unit_price": 321.7,
+   "vat_rate": 0.2,
+   "amount": 3217
+  },
+  {
+   "description": "Photocopier toner (see framework agreement)",
+   "quantity": 1,
+   "unit_price": 45552.4,
+   "vat_rate": 0.2,
+   "amount": 45552.4
+  },
+  {
+   "description": "Translation services (EN ↔ DE, 12k words)",
+   "quantity": 1,
+   "unit_price": 24651.5,
+   "vat_rate": 0.2,
+   "amount": 24651.5
+  },
+  {
+   "description": "Database optimisation retainer — March",
+   "quantity": 1,
+   "unit_price": 16860.8,
+   "vat_rate": 0.2,
+   "amount": 16860.8
+  },
+  {
+   "description": "Marketing collateral refresh",
+   "quantity": 2,
+   "unit_price": 45082.4,
+   "vat_rate": 0.2,
+   "amount": 90164.8
+  },
+  {
+   "description": "Travel expenses (London–Vienna)",
+   "quantity": 10,
+   "unit_price": 1291.7,
+   "vat_rate": 0.2,
+   "amount": 12917
+  },
+  {
+   "description": "Documentation cleanup (Sisyphean endeavour)",
+   "quantity": 4,
+   "unit_price": 29732.2,
+   "vat_rate": 0.2,
+   "amount": 118928.8
+  },
+  {
+   "description": "Consulting hours — Associate",
+   "quantity": 1,
+   "unit_price": 6089.2,
+   "vat_rate": 0.2,
+   "amount": 6089.2
+  }
+ ],
+ "subtotal": 318381.5,
+ "vat_rate": 0.2,
+ "vat_amount": 63676.3,
+ "discount_amount": 15919.08,
+ "total": 362477.33,
+ "payment_terms": "Payable within 14 days",
+ "bank_details": "Bank: BNP Paribas | IBAN: FR26 4743 3848 2279 7519 6871 936 | BIC: BNPAFRPPXXX"
+}

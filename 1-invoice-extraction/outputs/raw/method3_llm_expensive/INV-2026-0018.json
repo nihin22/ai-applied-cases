@@ -1,0 +1,86 @@
+{
+ "invoice_id": "INV-2026-0018",
+ "is_credit_note": false,
+ "vendor": "Massive Dynamic Europe Ltd",
+ "vendor_address": {
+  "street": "14 Pembroke-Brook Passage",
+  "postal_code": "EC1R 0AA",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Caledonian Moor Pension Management Ltd",
+ "recipient_address": {
+  "street": "42 Fenfell Rise",
+  "postal_code": "EC1M 3JB",
+  "city": "London"
+ },
+ "recipient_country": "GB",
+ "date": "2026-02-20",
+ "due_date": "2026-03-22",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Backup verification (annual)",
+   "quantity": 1,
+   "unit_price": 16347.12,
+   "vat_rate": 0.2,
+   "amount": 16347.12
+  },
+  {
+   "description": "Travel expenses (Frankfurt–Zürich)",
+   "quantity": 50,
+   "unit_price": 151.92,
+   "vat_rate": 0.2,
+   "amount": 7596.0
+  },
+  {
+   "description": "Regulatory filing — Companies House",
+   "quantity": 1,
+   "unit_price": 57686.64,
+   "vat_rate": 0.2,
+   "amount": 57686.64
+  },
+  {
+   "description": "Server colocation fees — rack 14-B",
+   "quantity": 1,
+   "unit_price": 42324.12,
+   "vat_rate": 0.2,
+   "amount": 42324.12
+  },
+  {
+   "description": "Architecture review (whiteboarding session)",
+   "quantity": 50,
+   "unit_price": 364.32,
+   "vat_rate": 0.2,
+   "amount": 18216.0
+  },
+  {
+   "description": "Software licence renewal — 50 seats",
+   "quantity": 2,
+   "unit_price": 28629.24,
+   "vat_rate": 0.2,
+   "amount": 57258.48
+  },
+  {
+   "description": "Emergency weekend support call (45 minutes, felt longer)",
+   "quantity": 1,
+   "unit_price": 22122.72,
+   "vat_rate": 0.2,
+   "amount": 22122.72
+  },
+  {
+   "description": "Executive workshop: 'AI Strategy'",
+   "quantity": 1,
+   "unit_price": 7915.56,
+   "vat_rate": 0.2,
+   "amount": 7915.56
+  }
+ ],
+ "subtotal": 229416.64,
+ "vat_rate": 0.2,
+ "vat_amount": 0,
+ "discount_amount": 0,
+ "total": 229466.64,
+ "payment_terms": "2/10 net 30",
+ "bank_details": "Lloyds Bank | IBAN: GB77 8909 2086 0094 1280 63 | BIC: LOYDGB21XXX"
+}

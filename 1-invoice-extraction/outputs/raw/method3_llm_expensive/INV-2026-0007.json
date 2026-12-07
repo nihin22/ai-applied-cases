@@ -1,0 +1,65 @@
+{
+ "invoice_id": "INV-2026-0007",
+ "is_credit_note": false,
+ "vendor": "Stark Industries Europe Ltd",
+ "vendor_address": {
+  "street": "19 Whitcomb-Stead Mews",
+  "postal_code": "E1 6BG",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Groupe Industriel Dufresne S.A.",
+ "recipient_address": {
+  "street": "12 avenue Verrebrille",
+  "postal_code": "75008",
+  "city": "Paris"
+ },
+ "recipient_country": "FR",
+ "date": "2026-03-09",
+ "due_date": "2026-03-09",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Software licence renewal — 50 seats",
+   "quantity": 1,
+   "unit_price": 39758.6,
+   "vat_rate": 0.2,
+   "amount": 39758.6
+  },
+  {
+   "description": "Backup verification (annual)",
+   "quantity": 100,
+   "unit_price": 128.3,
+   "vat_rate": 0.2,
+   "amount": 12830.0
+  },
+  {
+   "description": "Training materials — onboarding programme",
+   "quantity": 1,
+   "unit_price": 36391.5,
+   "vat_rate": 0.2,
+   "amount": 36391.5
+  },
+  {
+   "description": "Travel expenses (London–Vienna)",
+   "quantity": 2,
+   "unit_price": 2738.7,
+   "vat_rate": 0.2,
+   "amount": 5477.4
+  },
+  {
+   "description": "Quarterly newsletter design",
+   "quantity": 1,
+   "unit_price": 23080.6,
+   "vat_rate": 0.2,
+   "amount": 23080.6
+  }
+ ],
+ "subtotal": 117538.1,
+ "vat_rate": 0.2,
+ "vat_amount": 23507.62,
+ "discount_amount": 8815.36,
+ "total": 132230.36,
+ "payment_terms": "Due upon receipt",
+ "bank_details": "Bank: HSBC UK | IBAN: GB46 3948 0242 2322 9834 76 | BIC: HBUKGB4BXXX"
+}

@@ -1,0 +1,8 @@
+﻿zone,image,llm_count,roboflow_count,difference
+zone 1,zone1_IMG-20250318-WA0009,2,1,1
+zone 1,zone1_IMG-20250318-WA0010,6,0,6
+zone 1,zone1_IMG-20250318-WA0011,4,0,4
+zone 2,zone2_IMG-20250318-WA0012,39,1,38
+zone 2,zone2_IMG-20250318-WA0014,2,7,-5
+zone 3,zone3_IMG-20250318-WA0017,6,9,-3
+zone 3,zone3_IMG-20250318-WA0019,3,2,1

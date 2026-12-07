@@ -1,0 +1,58 @@
+{
+ "invoice_id": "INV-2026-0003",
+ "is_credit_note": false,
+ "vendor": "Pearson Hardman",
+ "vendor_address": {
+  "street": "25 Greywell Close",
+  "postal_code": "EC2R 6AA",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Bergkristall Maschinenbau GmbH",
+ "recipient_address": {
+  "street": "Roggenfeldallee 42",
+  "postal_code": "60311",
+  "city": "Frankfurt am Main"
+ },
+ "recipient_country": "DE",
+ "date": "2026-04-11",
+ "due_date": "2026-05-11",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Cloud infrastructure migration — Phase 2 of 7 (estimated)",
+   "quantity": 1,
+   "unit_price": 11402.0,
+   "vat_rate": 0.2,
+   "amount": 11402.0
+  },
+  {
+   "description": "Database optimisation retainer — March",
+   "quantity": 100,
+   "unit_price": 368.7,
+   "vat_rate": 0.2,
+   "amount": 36870.0
+  },
+  {
+   "description": "Retainer fee — ongoing counsel",
+   "quantity": 1,
+   "unit_price": 24079.0,
+   "vat_rate": 0.2,
+   "amount": 24079.0
+  },
+  {
+   "description": "Board meeting facilitation",
+   "quantity": 2,
+   "unit_price": 5082.5,
+   "vat_rate": 0.2,
+   "amount": 10165.0
+  }
+ ],
+ "subtotal": 82516.0,
+ "vat_rate": 0.2,
+ "vat_amount": 16503.2,
+ "discount_amount": 0,
+ "total": 99019.2,
+ "payment_terms": "2/10 net 30",
+ "bank_details": "Bank: HSBC UK | IBAN: GB61 0136 3964 9965 6502 82 | BIC: HBUKGB4BXXX"
+}

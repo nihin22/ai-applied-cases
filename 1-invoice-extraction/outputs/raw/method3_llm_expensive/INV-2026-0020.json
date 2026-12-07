@@ -1,0 +1,72 @@
+{
+ "invoice_id": "INV-2026-0020",
+ "is_credit_note": false,
+ "vendor": "Bluth Development Company LLC",
+ "vendor_address": {
+  "street": "19 Whitcomb-Stead Mews",
+  "postal_code": "E1 6BG",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Mittelstand Digital Solutions GmbH",
+ "recipient_address": {
+  "street": "Roggenfeldallee 42",
+  "postal_code": "60311",
+  "city": "Frankfurt am Main"
+ },
+ "recipient_country": "DE",
+ "date": "2026-01-02",
+ "due_date": "2026-01-16",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Travel expenses (Frankfurt–Zürich)",
+   "quantity": 1,
+   "unit_price": 19961.0,
+   "vat_rate": 0.0,
+   "amount": 19961.0
+  },
+  {
+   "description": "Database optimisation retainer — March",
+   "quantity": 5,
+   "unit_price": 793.5,
+   "vat_rate": 0.0,
+   "amount": 3967.5
+  },
+  {
+   "description": "Retainer fee — ongoing counsel",
+   "quantity": 4,
+   "unit_price": 37716.1,
+   "vat_rate": 0.0,
+   "amount": 150864.4
+  },
+  {
+   "description": "Server maintenance — March 2026",
+   "quantity": 4,
+   "unit_price": 33219.1,
+   "vat_rate": 0.0,
+   "amount": 132876.4
+  },
+  {
+   "description": "Consulting hours — Senior Partner",
+   "quantity": 1,
+   "unit_price": 12345.4,
+   "vat_rate": 0.0,
+   "amount": 12345.4
+  },
+  {
+   "description": "Annual subscription — enterprise tier (unused features included)",
+   "quantity": 5,
+   "unit_price": 203.1,
+   "vat_rate": 0.0,
+   "amount": 1015.5
+  }
+ ],
+ "subtotal": 321030.2,
+ "vat_rate": 0.0,
+ "vat_amount": 0.0,
+ "discount_amount": 0.0,
+ "total": 321030.2,
+ "payment_terms": "Payable within 14 days",
+ "bank_details": "Bank: HSBC UK | IBAN: GB33 6619 2995 6320 3116 09 | BIC: HBUKGB4BXXX"
+}

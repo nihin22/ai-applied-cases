@@ -1,0 +1,58 @@
+{
+ "invoice_id": "INV-2026-0019",
+ "is_credit_note": false,
+ "vendor": "Gekko & Associates Capital Advisory",
+ "vendor_address": {
+  "street": "7 Merrowdale Lane",
+  "postal_code": "EC2V 5AQ",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Alpenvista Kredit AG",
+ "recipient_address": {
+  "street": "Blumhofstrasse 5a",
+  "postal_code": "8001",
+  "city": "Zürich"
+ },
+ "recipient_country": "CH",
+ "date": "2026-03-31",
+ "due_date": "2026-04-30",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "SEO audit (Q1 2026)",
+   "quantity": 10.0,
+   "unit_price": 1411.3,
+   "vat_rate": 0.2,
+   "amount": 14113.0
+  },
+  {
+   "description": "Consulting hours — Associate",
+   "quantity": 1.0,
+   "unit_price": 16278.9,
+   "vat_rate": 0.2,
+   "amount": 16278.9
+  },
+  {
+   "description": "Documentation cleanup (Sisyphean endeavour)",
+   "quantity": 50.0,
+   "unit_price": 265.7,
+   "vat_rate": 0.2,
+   "amount": 13285.0
+  },
+  {
+   "description": "Translation services (EN ↔ DE, 12k words)",
+   "quantity": 2.0,
+   "unit_price": 33932.7,
+   "vat_rate": 0.2,
+   "amount": 67865.4
+  }
+ ],
+ "subtotal": 111542.3,
+ "vat_rate": 0.2,
+ "vat_amount": 22308.46,
+ "discount_amount": 7807.96,
+ "total": 126042.8,
+ "payment_terms": "Net 30 days",
+ "bank_details": "Bank: HSBC UK | IBAN: GB90 4630 1359 9738 4504 17 | BIC: HBUKGB4BXXX"
+}

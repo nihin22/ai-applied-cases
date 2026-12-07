@@ -1,0 +1,65 @@
+{
+ "invoice_id": "INV-2026-0040",
+ "is_credit_note": false,
+ "vendor": "Sterling Cooper Draper Pryce",
+ "vendor_address": {
+  "street": "7 Merrowdale Lane",
+  "postal_code": "EC2V 5AQ",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Société Continentale de Logistique S.A.",
+ "recipient_address": {
+  "street": "47 rue des Lilas Perdus",
+  "postal_code": "75008",
+  "city": "Paris"
+ },
+ "recipient_country": "FR",
+ "date": "2026-02-25",
+ "due_date": "2026-02-25",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "External reviewer honorarium",
+   "quantity": 3,
+   "unit_price": 17597.4,
+   "vat_rate": 0.2,
+   "amount": 52792.2
+  },
+  {
+   "description": "Executive workshop (2 days)",
+   "quantity": 4,
+   "unit_price": 51618.36,
+   "vat_rate": 0.2,
+   "amount": 206473.44
+  },
+  {
+   "description": "Consulting hours — Associate",
+   "quantity": 4,
+   "unit_price": 201.48,
+   "vat_rate": 0.2,
+   "amount": 805.92
+  },
+  {
+   "description": "Photocopier toner (see framework agreement)",
+   "quantity": 4,
+   "unit_price": 50417.52,
+   "vat_rate": 0.2,
+   "amount": 201670.08
+  },
+  {
+   "description": "Professional indemnity insurance — pro rata",
+   "quantity": 1,
+   "unit_price": 28329.72,
+   "vat_rate": 0.2,
+   "amount": 28329.72
+  }
+ ],
+ "subtotal": 490071.36,
+ "vat_rate": 0.2,
+ "vat_amount": 98014.27,
+ "discount_amount": 0,
+ "total": 499872.79,
+ "payment_terms": "Due upon receipt",
+ "bank_details": "HSBC UK | IBAN: GB66 4579 3810 0589 5047 59 | BIC: HBUKGB4BXXX"
+}

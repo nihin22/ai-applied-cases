@@ -1,0 +1,37 @@
+{
+ "invoice_id": "INV-2026-0029",
+ "is_credit_note": false,
+ "vendor": "Soylent GmbH & Co. KG",
+ "vendor_address": {
+  "street": "Eichkätzchenweg 12",
+  "postal_code": "40990",
+  "city": "Düsseldorf"
+ },
+ "vendor_country": "DE",
+ "recipient": "Alpenvista Kredit AG",
+ "recipient_address": {
+  "street": "Blumhofstrasse 5a",
+  "postal_code": "8001",
+  "city": "Zürich"
+ },
+ "recipient_country": "CH",
+ "date": "2026-01-12",
+ "due_date": "2026-01-12",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Photocopier toner (see framework agreement)",
+   "quantity": 20,
+   "unit_price": 443.88,
+   "vat_rate": 0,
+   "amount": 8877.6
+  }
+ ],
+ "subtotal": 8877.6,
+ "vat_rate": 0,
+ "vat_amount": 0,
+ "discount_amount": 0,
+ "total": 8877.6,
+ "payment_terms": "Due upon receipt",
+ "bank_details": "Sparkasse | IBAN: DE37 5757 7017 9964 5340 11 | BIC: SPKADEFFXXX"
+}

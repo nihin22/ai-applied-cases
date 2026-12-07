@@ -1,0 +1,65 @@
+{
+ "invoice_id": "INV-2026-0046",
+ "is_credit_note": false,
+ "vendor": "Praxis Consulting Group AG",
+ "vendor_address": {
+  "street": "Nebelkaiserweg 128",
+  "postal_code": "1070",
+  "city": "Wien"
+ },
+ "vendor_country": "AT",
+ "recipient": "Benelux Windmill Automation B.V.",
+ "recipient_address": {
+  "street": "Pelikaanhofkade 88",
+  "postal_code": "1015 DV",
+  "city": "Amsterdam"
+ },
+ "recipient_country": "NL",
+ "date": "2026-02-13",
+ "due_date": "2026-03-15",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Marketing collateral refresh",
+   "quantity": 3.0,
+   "unit_price": 28238.7,
+   "vat_rate": 0.2,
+   "amount": 84716.1
+  },
+  {
+   "description": "Cloud infrastructure migration — Phase 2 of 7 (estimated)",
+   "quantity": 3.0,
+   "unit_price": 3615.9,
+   "vat_rate": 0.2,
+   "amount": 10847.7
+  },
+  {
+   "description": "Backup verification (annual)",
+   "quantity": 4.0,
+   "unit_price": 43202.8,
+   "vat_rate": 0.2,
+   "amount": 172811.2
+  },
+  {
+   "description": "Strategic advisory — Q1 2026 (PowerPoints not included)",
+   "quantity": 5.0,
+   "unit_price": 807.1,
+   "vat_rate": 0.2,
+   "amount": 4035.5
+  },
+  {
+   "description": "Executive workshop: 'AI Strategy'",
+   "quantity": 2.0,
+   "unit_price": 49758.1,
+   "vat_rate": 0.2,
+   "amount": 99516.2
+  }
+ ],
+ "subtotal": 371926.7,
+ "vat_rate": 0.2,
+ "vat_amount": 74385.34,
+ "discount_amount": 0.0,
+ "total": 446312.04,
+ "payment_terms": "2/10 net 30",
+ "bank_details": "Raiffeisenbank Austria | IBAN: AT38 4817 3141 2789 9781 | BIC: RZBAATWWXXX"
+}

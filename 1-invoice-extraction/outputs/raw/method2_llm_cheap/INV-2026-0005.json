@@ -1,0 +1,37 @@
+{
+ "invoice_id": "INV-2026-0005",
+ "is_credit_note": false,
+ "vendor": "Initech Solutions GmbH",
+ "vendor_address": {
+  "street": "Eichkätzchenweg 12",
+  "postal_code": "40990",
+  "city": "Düsseldorf"
+ },
+ "vendor_country": "DE",
+ "recipient": "Groupe Industriel Dufresne S.A.",
+ "recipient_address": {
+  "street": "47 rue des Lilas Perdus",
+  "postal_code": "75008",
+  "city": "Paris"
+ },
+ "recipient_country": "FR",
+ "date": "2026-03-04",
+ "due_date": "2026-03-18",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Quarterly newsletter design",
+   "quantity": 2,
+   "unit_price": 30201.7,
+   "vat_rate": 0.2,
+   "amount": 60403.4
+  }
+ ],
+ "subtotal": 60403.4,
+ "vat_rate": 0.2,
+ "vat_amount": 12080.68,
+ "discount_amount": 1812.1,
+ "total": 70671.98,
+ "payment_terms": "Payable within 14 days",
+ "bank_details": "Commerzbank | IBAN: DE74 1752 5303 7249 7477 48 | BIC: COBADEFFXXX"
+}

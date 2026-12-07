@@ -1,0 +1,79 @@
+{
+ "invoice_id": "INV-2026-0010",
+ "is_credit_note": false,
+ "vendor": "Prestige Worldwide Ltd",
+ "vendor_address": {
+  "street": "7 Merrowdale Lane",
+  "postal_code": "EC2V 5AQ",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Donaustadt Digitalisierung GmbH",
+ "recipient_address": {
+  "street": "Feldspatplatz 9",
+  "postal_code": "5020",
+  "city": "Salzburg"
+ },
+ "recipient_country": "AT",
+ "date": "2026-03-25",
+ "due_date": "2026-04-24",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Emergency weekend support call (45 minutes, felt longer)",
+   "quantity": 10,
+   "unit_price": 123.2,
+   "vat_rate": 0.2,
+   "amount": 1232.0
+  },
+  {
+   "description": "Compliance audit preparation (regulations may have changed since)",
+   "quantity": 1,
+   "unit_price": 46465.0,
+   "vat_rate": 0.2,
+   "amount": 46465.0
+  },
+  {
+   "description": "Consulting hours — Senior Partner",
+   "quantity": 3,
+   "unit_price": 19670.3,
+   "vat_rate": 0.2,
+   "amount": 59010.9
+  },
+  {
+   "description": "Software licence renewal — 50 seats",
+   "quantity": 1,
+   "unit_price": 22360.5,
+   "vat_rate": 0.2,
+   "amount": 22360.5
+  },
+  {
+   "description": "Documentation cleanup (Sisyphean endeavour)",
+   "quantity": 2,
+   "unit_price": 23033.1,
+   "vat_rate": 0.2,
+   "amount": 46066.2
+  },
+  {
+   "description": "External reviewer honorarium",
+   "quantity": 4,
+   "unit_price": 4689.8,
+   "vat_rate": 0.2,
+   "amount": 18759.2
+  },
+  {
+   "description": "Consulting hours — Associate",
+   "quantity": 1,
+   "unit_price": 594.6,
+   "vat_rate": 0.2,
+   "amount": 594.6
+  }
+ ],
+ "subtotal": 194488.4,
+ "vat_rate": 0.2,
+ "vat_amount": 38897.68,
+ "discount_amount": 3889.77,
+ "total": 229496.31,
+ "payment_terms": "Net 30 days",
+ "bank_details": "Bank: Barclays | IBAN: GB10 4886 3703 5516 1208 91 | BIC: BARCGB22XXX"
+}

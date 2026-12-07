@@ -1,0 +1,59 @@
+﻿invoice_id,flag
+INV-2026-0002,VAT rate not printed; used 20%
+INV-2026-0002,printed total 188813.24 differs from recomputed 183313.83
+INV-2026-0003,conditional early-payment terms; discount not deducted
+INV-2026-0004,conditional early-payment terms; discount not deducted
+INV-2026-0004,printed total 218494.80 differs from recomputed 222953.88
+INV-2026-0006,prices printed incl. VAT; converted to net
+INV-2026-0006,printed subtotal incl. VAT 15507.44 differs from recomputed 15502.44
+INV-2026-0007,VAT rate not printed; used 20%
+INV-2026-0008,conditional early-payment terms; discount not deducted
+INV-2026-0009,conditional early-payment terms; discount not deducted
+INV-2026-0011,printed subtotal 5807.30 differs from recomputed 5797.30
+INV-2026-0012,VAT rate not printed; used 20%
+INV-2026-0012,printed total 163066.00 differs from recomputed 159868.63
+INV-2026-0013,prices printed incl. VAT; converted to net
+INV-2026-0013,printed subtotal incl. VAT 18882.68 differs from recomputed 18892.68
+INV-2026-0015,VAT rate not printed; used 20%
+INV-2026-0015,prices printed incl. VAT; converted to net
+INV-2026-0015,printed subtotal incl. VAT 159928.60 differs from recomputed 159918.60
+INV-2026-0016,printed total -144717.41 differs from recomputed -146179.20
+INV-2026-0018,prices printed incl. VAT; converted to net
+INV-2026-0018,conditional early-payment terms; discount not deducted
+INV-2026-0018,printed subtotal incl. VAT 229416.64 differs from recomputed 229466.64
+INV-2026-0019,VAT rate not printed; used 20%
+INV-2026-0021,conditional early-payment terms; discount not deducted
+INV-2026-0021,printed subtotal 260061.20 differs from recomputed 260051.20
+INV-2026-0023,prices printed incl. VAT; converted to net
+INV-2026-0024,printed subtotal 7600.00 differs from recomputed 7590.00
+INV-2026-0025,printed total 13156.92 differs from recomputed 13563.84
+INV-2026-0026,printed total 384159.02 differs from recomputed 391999.00
+INV-2026-0027,VAT rate not printed; used 20%
+INV-2026-0028,VAT rate not printed; used 20%
+INV-2026-0029,VAT rate not printed; used 20%
+INV-2026-0029,prices printed incl. VAT; converted to net
+INV-2026-0030,printed total 82218.49 differs from recomputed 83896.42
+INV-2026-0031,VAT rate not printed; used 20%
+INV-2026-0032,VAT rate not printed; used 20%
+INV-2026-0032,printed subtotal 265907.40 differs from recomputed 265897.40
+INV-2026-0033,prices printed incl. VAT; converted to net
+INV-2026-0034,VAT rate not printed; used 20%
+INV-2026-0034,prices printed incl. VAT; converted to net
+INV-2026-0035,printed subtotal 16679.30 differs from recomputed 16629.30
+INV-2026-0036,VAT rate not printed; used 20%
+INV-2026-0038,VAT rate not printed; used 20%
+INV-2026-0038,printed total 362477.33 differs from recomputed 366138.72
+INV-2026-0039,VAT rate not printed; used 20%
+INV-2026-0040,prices printed incl. VAT; converted to net
+INV-2026-0040,printed total 499872.79 differs from recomputed 490071.36
+INV-2026-0041,prices printed incl. VAT; converted to net
+INV-2026-0041,printed total 154253.98 differs from recomputed 159024.72
+INV-2026-0044,printed subtotal 118167.90 differs from recomputed 118177.90
+INV-2026-0045,VAT rate not printed; used 20%
+INV-2026-0045,printed total 398982.30 differs from recomputed 411321.96
+INV-2026-0046,conditional early-payment terms; discount not deducted
+INV-2026-0047,VAT rate not printed; used 20%
+INV-2026-0047,printed subtotal 116556.90 differs from recomputed 116551.90
+INV-2026-0049,VAT rate not printed; used 20%
+INV-2026-0050,VAT rate not printed; used 20%
+INV-2026-0050,conditional early-payment terms; discount not deducted

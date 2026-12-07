@@ -1,0 +1,58 @@
+{
+ "invoice_id": "INV-2026-0045",
+ "is_credit_note": false,
+ "vendor": "Tyrell Corporation Europe S.à r.l.",
+ "vendor_address": {
+  "street": "23 rue de la Croix-Brisée",
+  "postal_code": "75001",
+  "city": "Paris"
+ },
+ "vendor_country": "FR",
+ "recipient": "Benelux Windmill Automation B.V.",
+ "recipient_address": {
+  "street": "Walvisgracht 421",
+  "postal_code": "1017 BP",
+  "city": "Amsterdam"
+ },
+ "recipient_country": "NL",
+ "date": "2026-02-20",
+ "due_date": "2026-03-22",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Documentation cleanup (Sisyphean endeavour)",
+   "quantity": 3,
+   "unit_price": 46547.9,
+   "vat_rate": 0.2,
+   "amount": 139643.7
+  },
+  {
+   "description": "Travel expenses (London–Vienna)",
+   "quantity": 50,
+   "unit_price": 80.3,
+   "vat_rate": 0.2,
+   "amount": 4015.0
+  },
+  {
+   "description": "Retainer fee — ongoing counsel",
+   "quantity": 4,
+   "unit_price": 35489.7,
+   "vat_rate": 0.2,
+   "amount": 141958.8
+  },
+  {
+   "description": "Compliance audit preparation (regulations may have changed since)",
+   "quantity": 4,
+   "unit_price": 14287.7,
+   "vat_rate": 0.2,
+   "amount": 57150.8
+  }
+ ],
+ "subtotal": 342768.3,
+ "vat_rate": 0.2,
+ "vat_amount": 68553.66,
+ "discount_amount": 0,
+ "total": 398982.3,
+ "payment_terms": "Net 30 days",
+ "bank_details": "Société Générale | IBAN: FR21 6923 7965 2915 5835 2875 921 | BIC: SOGEFRPPXXX"
+}

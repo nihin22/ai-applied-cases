@@ -1,0 +1,65 @@
+{
+ "invoice_id": "INV-2026-0044",
+ "is_credit_note": false,
+ "vendor": "Nakatomi Trading Corporation",
+ "vendor_address": {
+  "street": "19 Whitcomb-Stead Mews",
+  "postal_code": "E1 6BG",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Benelux Windmill Automation B.V.",
+ "recipient_address": {
+  "street": "Walvisgracht 421",
+  "postal_code": "1017 BP",
+  "city": "Amsterdam"
+ },
+ "recipient_country": "NL",
+ "date": "2026-02-04",
+ "due_date": "2026-02-04",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Data room hosting — February 2026",
+   "quantity": 2,
+   "unit_price": 334.6,
+   "vat_rate": 0.2,
+   "amount": 669.2
+  },
+  {
+   "description": "For Penetration testing — scope per SOW 2026-03, we invoice",
+   "quantity": 1,
+   "unit_price": 46049.7,
+   "vat_rate": 0.2,
+   "amount": 46049.7
+  },
+  {
+   "description": "Consulting hours — Associate",
+   "quantity": 10,
+   "unit_price": 281.2,
+   "vat_rate": 0.2,
+   "amount": 2812.0
+  },
+  {
+   "description": "Training materials — onboarding programme",
+   "quantity": 3,
+   "unit_price": 16585.8,
+   "vat_rate": 0.2,
+   "amount": 49757.4
+  },
+  {
+   "description": "For Backup verification (annual), we invoice",
+   "quantity": 1,
+   "unit_price": 18889.6,
+   "vat_rate": 0.2,
+   "amount": 18889.6
+  }
+ ],
+ "subtotal": 118167.9,
+ "vat_rate": 0.2,
+ "vat_amount": 18749.41,
+ "discount_amount": 8863.34,
+ "total": 128063.97,
+ "payment_terms": "Due upon receipt",
+ "bank_details": "Bank: Barclays | IBAN: GB36 3687 7371 5809 7097 82 | BIC: BARCGB22XXX"
+}

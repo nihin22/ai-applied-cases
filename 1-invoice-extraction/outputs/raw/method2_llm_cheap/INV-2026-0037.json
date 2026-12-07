@@ -1,0 +1,58 @@
+{
+ "invoice_id": "INV-2026-0037",
+ "is_credit_note": false,
+ "vendor": "Duff Beverages Ltd.",
+ "vendor_address": {
+  "street": "42 Fenfell Rise",
+  "postal_code": "EC1M 3JB",
+  "city": "London"
+ },
+ "vendor_country": "GB",
+ "recipient": "Bergkristall Maschinenbau GmbH",
+ "recipient_address": {
+  "street": "Roggenfeldallee 42",
+  "postal_code": "60311",
+  "city": "Frankfurt am Main"
+ },
+ "recipient_country": "DE",
+ "date": "2026-02-16",
+ "due_date": "2026-04-17",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Data room hosting — February 2026",
+   "quantity": 1,
+   "unit_price": 13901.7,
+   "vat_rate": 0.2,
+   "amount": 13901.7
+  },
+  {
+   "description": "Training materials — onboarding programme",
+   "quantity": 1,
+   "unit_price": 15785.5,
+   "vat_rate": 0.2,
+   "amount": 15785.5
+  },
+  {
+   "description": "Software licence renewal — 50 seats",
+   "quantity": 1,
+   "unit_price": 19778.8,
+   "vat_rate": 0.2,
+   "amount": 19778.8
+  },
+  {
+   "description": "Due-diligence memorandum — Project Thornbury",
+   "quantity": 5,
+   "unit_price": 488.3,
+   "vat_rate": 0.2,
+   "amount": 2441.5
+  }
+ ],
+ "subtotal": 51907.5,
+ "vat_rate": 0.2,
+ "vat_amount": 10381.5,
+ "discount_amount": 0,
+ "total": 62289.0,
+ "payment_terms": "Net 60 days",
+ "bank_details": "Bank: HSBC UK | IBAN: GB14 6759 3441 9123 0726 92 | BIC: HBUKGB4BXXX"
+}

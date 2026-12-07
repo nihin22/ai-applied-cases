@@ -1,0 +1,72 @@
+{
+ "invoice_id": "INV-2026-0022",
+ "is_credit_note": false,
+ "vendor": "Umbrella Corporation Europe AG",
+ "vendor_address": {
+  "street": "rue du Lac-Caché 42",
+  "postal_code": "1204",
+  "city": "Genève"
+ },
+ "vendor_country": "CH",
+ "recipient": "Instituto Meridiano Tecnológico S.L.",
+ "recipient_address": {
+  "street": "Passeig del Carmel Amagat 91",
+  "postal_code": "08008",
+  "city": "Barcelona"
+ },
+ "recipient_country": "ES",
+ "date": "2026-04-08",
+ "due_date": "2026-06-07",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Executive workshop: 'AI Strategy'",
+   "quantity": 1,
+   "unit_price": 41070.1,
+   "vat_rate": 0.2,
+   "amount": 41070.1
+  },
+  {
+   "description": "Compliance audit preparation (regulations may have changed since)",
+   "quantity": 50,
+   "unit_price": 189.3,
+   "vat_rate": 0.2,
+   "amount": 9465.0
+  },
+  {
+   "description": "Annual subscription — enterprise tier (unused features included)",
+   "quantity": 5,
+   "unit_price": 1093.3,
+   "vat_rate": 0.2,
+   "amount": 5466.5
+  },
+  {
+   "description": "Executive workshop (2 days)",
+   "quantity": 10,
+   "unit_price": 203.6,
+   "vat_rate": 0.2,
+   "amount": 2036.0
+  },
+  {
+   "description": "Incident response (post-mortem deliverable pending)",
+   "quantity": 1,
+   "unit_price": 7518.5,
+   "vat_rate": 0.2,
+   "amount": 7518.5
+  },
+  {
+   "description": "Penetration testing — scope per SOW 2026-03",
+   "quantity": 4,
+   "unit_price": 29751.3,
+   "vat_rate": 0.2,
+   "amount": 119005.2
+  }
+ ],
+ "subtotal": 184561.3,
+ "vat_rate": 0.2,
+ "vat_amount": 36912.26,
+ "discount_amount": 13842.1,
+ "total": 207631.46,
+ "payment_terms": "Net 60 days",
+ "bank_details": "UBS | IBAN: CH87 0969 9010 2475 8331 8 | BIC: UBSWCHZH80A"
+}

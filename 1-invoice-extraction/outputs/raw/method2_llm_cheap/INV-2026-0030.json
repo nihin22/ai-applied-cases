@@ -1,0 +1,58 @@
+{
+ "invoice_id": "INV-2026-0030",
+ "is_credit_note": false,
+ "vendor": "ACME Laboratories International S.A.",
+ "vendor_address": {
+  "street": "5 cours Magnolia-Sèche",
+  "postal_code": "13100",
+  "city": "Aix-en-Provence"
+ },
+ "vendor_country": "FR",
+ "recipient": "Helvetica Technische Beratung AG",
+ "recipient_address": {
+  "street": "Rebenhangweg 91",
+  "postal_code": "8001",
+  "city": "Zürich"
+ },
+ "recipient_country": "CH",
+ "date": "2026-02-28",
+ "due_date": "2026-04-29",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "Executive workshop: 'AI Strategy'",
+   "quantity": 2,
+   "unit_price": 16245.8,
+   "vat_rate": 0.2,
+   "amount": 32491.6
+  },
+  {
+   "description": "Incident response (post-mortem deliverable pending)",
+   "quantity": 10,
+   "unit_price": 1199.3,
+   "vat_rate": 0.2,
+   "amount": 11993.0
+  },
+  {
+   "description": "Quarterly newsletter design",
+   "quantity": 20,
+   "unit_price": 435.5,
+   "vat_rate": 0.2,
+   "amount": 8710.0
+  },
+  {
+   "description": "Consulting hours — Senior Partner",
+   "quantity": 50,
+   "unit_price": 427.6,
+   "vat_rate": 0.2,
+   "amount": 21380.0
+  }
+ ],
+ "subtotal": 74574.6,
+ "vat_rate": 0.2,
+ "vat_amount": 14914.92,
+ "discount_amount": 5593.1,
+ "total": 82218.49,
+ "payment_terms": "Net 60 days",
+ "bank_details": "Société Générale | IBAN: FR14 2424 4534 5683 2832 5650 001 | BIC: SOGEFRPPXXX"
+}

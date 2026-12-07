@@ -1,0 +1,19 @@
+# Definition produced by gemini-flash-lite-latest. Edit if it does not match your intended meaning.
+
+**1. Definition**
+A visually "fancy" annual report uses intentional, high-end graphic design to transform dense financial data into an engaging brand experience. It features sophisticated layouts, rich imagery, and cohesive art direction that rivals a glossy magazine, prioritizing aesthetic appeal alongside readability.
+
+**2. Concrete Visual Features**
+*   **Typography:** Hierarchy, custom font pairings, and creative sizing.
+*   **Color & Branding:** Custom palettes extending beyond basic corporate logos.
+*   **Layout & White Space:** Asymmetry, grid-breaking elements, and generous breathing room.
+*   **Imagery:** Original photography, bespoke iconography, and abstract art.
+*   **Data Visualization:** Custom-designed, branded charts and infographics.
+*   **Production Quality:** Cover design, page-turn transitions, and thematic consistency.
+
+**3. The 1–5 Rating Scale**
+*   **1 (Basic/Plain):** Looks like an unstyled word processor or spreadsheet export. Black-and-white or single-accent color, standard default fonts (e.g., Arial, Times New Roman), dense text blocks, and default Excel-style tables and charts. 
+*   **2 (Standard Corporate):** A functional, template-driven design. Features the company’s logo and primary brand color, standard two-column layouts, and basic stock photos. Clean and readable, but lacks creative flair.
+*   **3 (Polished/Professional):** Clearly designed by a professional. Uses custom font pairings, a cohesive multi-color palette, and well-organized grids. Includes decent infographics and contextual photography, but remains relatively conventional.
+*   **4 (Creative/High-End):** A stylish, magazine-like experience. Features bold typography, custom asymmetrical layouts, generous white space, bespoke iconography, and beautifully styled, branded data visualizations. It feels immersive and deliberate.
+*   **5 (Bespoke Masterpiece):** A cutting-edge art piece. Pushes design boundaries with stunning cover art, bespoke illustrations, deeply integrated thematic concepts across every page, experimental layouts, and world-class photography. It could easily sit on a coffee table.

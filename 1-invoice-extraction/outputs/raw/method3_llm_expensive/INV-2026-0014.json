@@ -1,0 +1,51 @@
+{
+ "invoice_id": "INV-2026-0014",
+ "is_credit_note": true,
+ "vendor": "InGen BioSciences S.A.",
+ "vendor_address": {
+  "street": "47 rue des Lilas Perdus",
+  "postal_code": "75008",
+  "city": "Paris"
+ },
+ "vendor_country": "FR",
+ "recipient": "Société Continentale de Logistique S.A.",
+ "recipient_address": {
+  "street": "8 place Thomery-Dupré",
+  "postal_code": "69001",
+  "city": "Lyon"
+ },
+ "recipient_country": "FR",
+ "date": "2026-01-20",
+ "due_date": "2026-01-20",
+ "currency": "EUR",
+ "line_items": [
+  {
+   "description": "SEO audit (Q1 2026)",
+   "quantity": 10.0,
+   "unit_price": -1506.8,
+   "vat_rate": 0.2,
+   "amount": -15068.0
+  },
+  {
+   "description": "Executive workshop: 'AI Strategy'",
+   "quantity": 4.0,
+   "unit_price": -736.9,
+   "vat_rate": 0.2,
+   "amount": -2947.6
+  },
+  {
+   "description": "Professional indemnity insurance — pro rata",
+   "quantity": 1.0,
+   "unit_price": -48335.5,
+   "vat_rate": 0.2,
+   "amount": -48335.5
+  }
+ ],
+ "subtotal": -66351.1,
+ "vat_rate": 0.2,
+ "vat_amount": -13270.22,
+ "discount_amount": 0.0,
+ "total": -79621.32,
+ "payment_terms": "Due upon receipt",
+ "bank_details": "Crédit Agricole | IBAN: FR75 1791 1227 6454 0627 9995 590 | BIC: AGRIFRPPXXX"
+}
